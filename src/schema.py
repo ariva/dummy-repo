@@ -1,1 +1,1 @@
-# change 111: fix: the thing from the meeting
+# change 144: fix: duplicate events on retry
