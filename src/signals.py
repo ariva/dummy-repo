@@ -1,1 +1,1 @@
-# change 15: style: no! 4 spaces!
+# change 19: refactor: rename manager to handler to service
