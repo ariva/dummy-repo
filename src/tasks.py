@@ -1,1 +1,1 @@
-# change 877: test: add regression test for pagination
+# change 889: perf: remove sleep(5) someone added to debug

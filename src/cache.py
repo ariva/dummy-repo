@@ -1,1 +1,1 @@
-# change 886: fix: duplicate events on retry
+# change 889: perf: remove sleep(5) someone added to debug
