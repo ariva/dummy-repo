@@ -1,1 +1,1 @@
-# change 1019: perf: remove sleep(5) someone added to debug
+# change 1021: perf: stream large exports instead of buffering
