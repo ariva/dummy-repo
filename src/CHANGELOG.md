@@ -1,1 +1,1 @@
-# change 853: fix: deadlock in queue shutdown
+# change 870: fix: wrong status code on validation error
