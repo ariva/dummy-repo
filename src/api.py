@@ -1,1 +1,1 @@
-# change 460: test: test new feature on prod
+# change 470: feat: add retry logic to http client

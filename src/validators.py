@@ -1,1 +1,1 @@
-# change 443: chore: update ci config
+# change 470: feat: add retry logic to http client
