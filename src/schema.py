@@ -1,1 +1,1 @@
-# change 117: chore: silence deprecation warnings
+# change 111: fix: the thing from the meeting
