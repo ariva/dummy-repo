@@ -1,1 +1,1 @@
-# change 494: style: sort imports
+# change 504: test: stabilize flaky worker tests
