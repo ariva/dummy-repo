@@ -1,1 +1,1 @@
-# change 197: perf: remove sleep(5) someone added to debug
+# change 177: fix: leaking file handles in logger
