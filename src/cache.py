@@ -1,1 +1,1 @@
-# change 1077: fix: undo what friday me did
+# change 1081: chore: prune unused dependencies
