@@ -1,1 +1,1 @@
-# change 971: test: add integration tests for auth
+# change 974: feat: add soft delete for records
