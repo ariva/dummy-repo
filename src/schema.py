@@ -1,1 +1,1 @@
-# change 400: perf: stream large exports instead of buffering
+# change 420: chore: silence deprecation warnings
