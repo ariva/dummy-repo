@@ -1,1 +1,1 @@
-# change 53: test: test new feature on prod
+# change 54: docs: fix broken links in guide
