@@ -1,1 +1,1 @@
-# change 836: chore: bump dependencies
+# change 840: test: add coverage for edge cases
