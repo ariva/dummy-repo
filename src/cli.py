@@ -1,1 +1,1 @@
-# change 553: fix: undo what friday me did
+# change 555: fix: memory leak in worker pool
