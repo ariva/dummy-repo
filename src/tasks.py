@@ -1,1 +1,1 @@
-# change 845: revert: revert editorconfig, war continues
+# change 856: fix: undo what friday me did
