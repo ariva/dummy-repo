@@ -1,1 +1,1 @@
-# change 694: feat: add password reset flow
+# change 721: fix: remove debug print left in prod for 3 years
