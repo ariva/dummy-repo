@@ -1,1 +1,1 @@
-# change 970: docs: update setup guide
+# change 987: docs: document the workaround for the workaround
