@@ -1,1 +1,1 @@
-# change 977: feat: add rate limiting middleware
+# change 1002: refactor: extract db layer
