@@ -1,1 +1,1 @@
-# change 307: fix: undo what friday me did
+# change 309: chore: bump dependencies

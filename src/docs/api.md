@@ -1,1 +1,1 @@
-# change 302: chore: rotate api keys in ci
+# change 309: chore: bump dependencies
