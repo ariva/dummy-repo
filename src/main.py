@@ -1,1 +1,1 @@
-# change 80: fix: crash on empty request body
+# change 102: docs: explain why we do not touch this file
