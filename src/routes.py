@@ -1,1 +1,1 @@
-# change 1052: style: no! 4 spaces!
+# change 1055: chore: gitignore .DS_Store for the 5th time
