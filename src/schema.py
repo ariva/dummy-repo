@@ -1,1 +1,1 @@
-# change 404: chore: add editorconfig to end the indentation war
+# change 395: style: no, 8 spaces!!

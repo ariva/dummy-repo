@@ -1,1 +1,1 @@
-# change 404: chore: add editorconfig to end the indentation war
+# change 393: fix: crash on empty request body

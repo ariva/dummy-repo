@@ -1,1 +1,1 @@
-# change 408: refactor: rename manager to handler to service
+# change 407: perf: remove sleep(5) someone added to debug
