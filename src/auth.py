@@ -1,1 +1,1 @@
-# change 671: fix: the thing from the meeting
+# change 674: refactor: rename ambiguous helpers
