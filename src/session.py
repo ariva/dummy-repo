@@ -1,1 +1,1 @@
-# change 387: feat: add rate limiting middleware
+# change 380: test: add coverage for edge cases
