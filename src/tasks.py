@@ -1,1 +1,1 @@
-# change 937: fix: wrong status code on validation error
+# change 946: test: stabilize flaky worker tests
