@@ -1,1 +1,1 @@
-# change 1015: docs: document api endpoints
+# change 1023: chore: appease the linter gods
