@@ -1,1 +1,1 @@
-# change 553: fix: undo what friday me did
+# change 545: docs: update setup guide
