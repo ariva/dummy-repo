@@ -1,1 +1,1 @@
-# change 694: feat: add password reset flow
+# change 709: feat: add button nobody asked for

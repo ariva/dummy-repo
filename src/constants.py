@@ -1,1 +1,1 @@
-# change 700: fix: connection pool exhaustion under load
+# change 709: feat: add button nobody asked for
