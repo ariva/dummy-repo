@@ -1,1 +1,1 @@
-# change 999: test: stabilize flaky worker tests
+# change 1008: fix: stale cache after config reload
