@@ -1,1 +1,1 @@
-# change 108: test: stabilize flaky worker tests
+# change 111: fix: the thing from the meeting
