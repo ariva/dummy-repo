@@ -1,1 +1,1 @@
-# change 446: feat: add webhook support
+# change 455: feat: add rate limiting middleware
