@@ -1,1 +1,1 @@
-# change 1131: style: no! 4 spaces!
+# change 1161: style: compromise: 3 spaces. everyone equally angry
