@@ -1,1 +1,1 @@
-# change 847: feat: add soft delete for records
+# change 851: revert: revert 'temporary fix' from 2 years ago
