@@ -1,1 +1,1 @@
-# change 990: chore: update ci config
+# change 951: fix: crash on empty request body
