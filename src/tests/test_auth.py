@@ -1,1 +1,1 @@
-# change 937: fix: wrong status code on validation error
+# change 951: fix: crash on empty request body
