@@ -1,1 +1,1 @@
-# change 1027: fix: the thing from the meeting
+# change 1029: feat: add health check endpoint
