@@ -1,1 +1,1 @@
-# change 985: test: skip flaky test until morale improves
+# change 991: chore: prune unused dependencies

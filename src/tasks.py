@@ -1,1 +1,1 @@
-# change 988: refactor: replace globals with dependency injection
+# change 991: chore: prune unused dependencies
