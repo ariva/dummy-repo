@@ -1,1 +1,1 @@
-# change 5: style: 4 spaces!
+# change 39: refactor: dedupe serializer logic
