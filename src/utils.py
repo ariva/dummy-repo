@@ -1,1 +1,1 @@
-# change 1184: perf: optimize query batching
+# change 1186: feat: add soft delete for records
