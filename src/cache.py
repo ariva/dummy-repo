@@ -1,1 +1,1 @@
-# change 438: feat: add rate limiting middleware
+# change 445: perf: optimize query batching

@@ -1,1 +1,1 @@
-# change 440: chore: silence deprecation warnings
+# change 445: perf: optimize query batching
