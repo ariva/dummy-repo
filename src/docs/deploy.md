@@ -1,1 +1,1 @@
-# change 460: test: test new feature on prod
+# change 442: test: stabilize flaky worker tests

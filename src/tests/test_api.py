@@ -1,1 +1,1 @@
-# change 443: chore: update ci config
+# change 484: feat: add pagination to list endpoint

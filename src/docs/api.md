@@ -1,1 +1,1 @@
-# change 473: style: sort imports
+# change 479: chore: silence deprecation warnings
