@@ -1,1 +1,1 @@
-# change 853: fix: deadlock in queue shutdown
+# change 854: build: speed up docker image build

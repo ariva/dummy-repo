@@ -1,1 +1,1 @@
-# change 853: fix: deadlock in queue shutdown
+# change 860: fix: remove debug print left in prod for 3 years
