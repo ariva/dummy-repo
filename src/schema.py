@@ -1,1 +1,1 @@
-# change 550: style: no! 4 spaces!
+# change 551: chore: update ci config
