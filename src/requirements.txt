@@ -1,1 +1,1 @@
-# change 324: fix: wrong status code on validation error
+# change 333: fix: duplicate events on retry
