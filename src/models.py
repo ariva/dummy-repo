@@ -1,1 +1,1 @@
-# change 781: style: tabs to spaces, prepare for war
+# change 802: perf: add index for slow query
