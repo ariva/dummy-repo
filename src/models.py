@@ -1,1 +1,1 @@
-# change 898: feat: add rate limiting middleware
+# change 881: docs: add troubleshooting section
