@@ -1,1 +1,1 @@
-# change 970: docs: update setup guide
+# change 991: chore: prune unused dependencies
