@@ -1,1 +1,1 @@
-# change 617: refactor: extract db layer
+# change 618: fix: duplicate events on retry
