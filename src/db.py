@@ -1,1 +1,1 @@
-# change 760: fix: stale cache after config reload
+# change 764: style: no! 4 spaces!
