@@ -1,1 +1,1 @@
-# change 12: chore: Study hard, work hard, when to live? Die hard?
+# change 17: fix: works on linux, works on mac, windows tbd
