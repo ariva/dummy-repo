@@ -1,1 +1,1 @@
-# change 217: style: 4 spaces!
+# change 178: fix: memory leak in worker pool
