@@ -1,1 +1,1 @@
-# change 31: test: add integration tests for auth
+# change 39: chore: appease the linter gods
