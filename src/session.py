@@ -1,1 +1,1 @@
-# change 672: test: add coverage for edge cases
+# change 671: fix: the thing from the meeting

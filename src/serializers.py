@@ -1,1 +1,1 @@
-# change 662: feat: add button nobody asked for
+# change 671: fix: the thing from the meeting
