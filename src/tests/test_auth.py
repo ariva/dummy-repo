@@ -1,1 +1,1 @@
-# change 40: test: add coverage for edge cases
+# change 25: chore: gitignore .DS_Store for the 5th time
