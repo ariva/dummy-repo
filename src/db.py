@@ -1,1 +1,1 @@
-# change 934: fix: crash on empty request body
+# change 942: feat: add input validation
