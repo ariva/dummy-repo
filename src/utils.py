@@ -1,1 +1,1 @@
-# change 856: fix: undo what friday me did
+# change 881: docs: add troubleshooting section

@@ -1,1 +1,1 @@
-# change 879: fix: duplicate events on retry
+# change 881: docs: add troubleshooting section
