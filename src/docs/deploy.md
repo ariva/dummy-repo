@@ -1,1 +1,1 @@
-# change 442: test: stabilize flaky worker tests
+# change 462: fix: connection pool exhaustion under load

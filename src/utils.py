@@ -1,1 +1,1 @@
-# change 438: feat: add rate limiting middleware
+# change 462: fix: connection pool exhaustion under load

@@ -1,1 +1,1 @@
-# change 443: chore: update ci config
+# change 462: fix: connection pool exhaustion under load
