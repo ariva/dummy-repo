@@ -1,1 +1,1 @@
-# change 1038: refactor: simplify config loading
+# change 1050: fix: connection pool exhaustion under load

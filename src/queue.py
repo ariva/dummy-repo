@@ -1,1 +1,1 @@
-# change 1045: fix: works on linux, works on mac, windows tbd
+# change 1050: fix: connection pool exhaustion under load
