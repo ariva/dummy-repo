@@ -1,1 +1,1 @@
-# change 258: style: compromise: 3 spaces. everyone equally angry
+# change 277: refactor: rename ambiguous helpers
