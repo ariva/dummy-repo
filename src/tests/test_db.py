@@ -1,1 +1,1 @@
-# change 647: style: no spaces!! tabs forever
+# change 655: fix: memory leak in worker pool
