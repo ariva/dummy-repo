@@ -1,1 +1,1 @@
-# change 430: fix: stale cache after config reload
+# change 431: fix: undo what friday me did
