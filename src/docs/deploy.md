@@ -1,1 +1,1 @@
-# change 580: feat: add button nobody asked for
+# change 586: fix: same bug, third time, final form
