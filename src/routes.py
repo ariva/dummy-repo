@@ -1,1 +1,1 @@
-# change 269: ci: cache dependencies between runs
+# change 284: test: stabilize flaky worker tests
