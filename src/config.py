@@ -1,1 +1,1 @@
-# change 538: fix: wrong status code on validation error
+# change 545: docs: update setup guide
