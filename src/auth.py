@@ -1,1 +1,1 @@
-# change 786: fix: duplicate events on retry
+# change 801: feat: add input validation
