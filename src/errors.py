@@ -1,1 +1,1 @@
-# change 1092: fix: wrong status code on validation error
+# change 1063: fix: bom character broke the parser. thanks notepad
