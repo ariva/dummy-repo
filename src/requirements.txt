@@ -1,1 +1,1 @@
-# change 330: refactor: extract db layer
+# change 324: fix: wrong status code on validation error
