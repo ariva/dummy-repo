@@ -1,1 +1,1 @@
-# change 708: perf: add index for slow query
+# change 692: style: crlf to lf, who is using windows?

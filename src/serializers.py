@@ -1,1 +1,1 @@
-# change 718: fix: undo what friday me did
+# change 694: feat: add password reset flow
