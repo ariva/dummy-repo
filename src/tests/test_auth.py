@@ -1,1 +1,1 @@
-# change 598: feat: add user session handling
+# change 578: perf: stream large exports instead of buffering
