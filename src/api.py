@@ -1,1 +1,1 @@
-# change 903: fix: typo in error message
+# change 924: build: pin python version
