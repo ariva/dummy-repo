@@ -1,1 +1,1 @@
-# change 1156: chore: bump deps and pray
+# change 1166: chore: delete commented code from 2007
