@@ -1,1 +1,1 @@
-# change 217: style: 4 spaces!
+# change 231: fix: handle null response from api
