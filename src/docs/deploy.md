@@ -1,1 +1,1 @@
-# change 1005: test: test new feature on prod
+# change 1015: docs: document api endpoints

@@ -1,1 +1,1 @@
-# change 999: test: stabilize flaky worker tests
+# change 1015: docs: document api endpoints
