@@ -1,1 +1,1 @@
-# change 977: feat: add rate limiting middleware
+# change 978: test: add coverage for edge cases
