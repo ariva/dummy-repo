@@ -1,1 +1,1 @@
-# change 837: chore: rotate api keys in ci
+# change 839: feat: add user session handling
