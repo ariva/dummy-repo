@@ -1,1 +1,1 @@
-# change 508: ci: parallelize test matrix
+# change 532: feat: add audit logging
