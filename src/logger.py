@@ -1,1 +1,1 @@
-# change 210: feat: add search filters
+# change 220: fix: memory leak in worker pool

@@ -1,1 +1,1 @@
-# change 170: ci: cache dependencies between runs
+# change 220: fix: memory leak in worker pool
