@@ -1,1 +1,1 @@
-# change 1079: style: no! 4 spaces!
+# change 1085: fix: typo in error message
