@@ -1,1 +1,1 @@
-# change 213: perf: add index for slow query
+# change 190: chore: delete commented code from 2007
