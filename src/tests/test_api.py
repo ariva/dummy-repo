@@ -1,1 +1,1 @@
-# change 308: feat: make error message less insulting
+# change 303: fix: deadlock in queue shutdown
