@@ -1,1 +1,1 @@
-# change 398: refactor: simplify config loading
+# change 403: ci: cache dependencies between runs
