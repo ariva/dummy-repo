@@ -1,1 +1,1 @@
-# change 299: fix: race condition in cache refresh
+# change 302: chore: rotate api keys in ci
