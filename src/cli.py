@@ -1,1 +1,1 @@
-# change 375: docs: add troubleshooting section
+# change 384: docs: update setup guide
