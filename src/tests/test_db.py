@@ -1,1 +1,1 @@
-# change 803: fix: deadlock in queue shutdown
+# change 800: style: no spaces!! tabs forever

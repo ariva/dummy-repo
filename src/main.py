@@ -1,1 +1,1 @@
-# change 803: fix: deadlock in queue shutdown
+# change 786: fix: duplicate events on retry
