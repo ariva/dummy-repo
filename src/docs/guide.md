@@ -1,1 +1,1 @@
-# change 934: fix: crash on empty request body
+# change 943: fix: typo in error message
