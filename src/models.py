@@ -1,1 +1,1 @@
-# change 1141: revert: revert 'temporary fix' from 2 years ago
+# change 1174: test: add regression test for pagination
