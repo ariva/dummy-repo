@@ -1,1 +1,1 @@
-# change 246: feat: add password reset flow
+# change 257: feat: add dark mode toggle
