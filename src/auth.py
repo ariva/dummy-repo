@@ -1,1 +1,1 @@
-# change 754: chore: prune unused dependencies
+# change 756: fix: the thing from the meeting
