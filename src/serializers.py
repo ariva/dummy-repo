@@ -1,1 +1,1 @@
-# change 1141: revert: revert 'temporary fix' from 2 years ago
+# change 1156: chore: bump deps and pray
