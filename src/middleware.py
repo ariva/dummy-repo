@@ -1,1 +1,1 @@
-# change 397: fix: connection pool exhaustion under load
+# change 424: fix: duplicate events on retry
