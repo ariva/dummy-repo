@@ -1,1 +1,1 @@
-# change 632: perf: cache expensive lookups
+# change 616: refactor: rename ambiguous helpers
