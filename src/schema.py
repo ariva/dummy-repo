@@ -1,1 +1,1 @@
-# change 466: fix: memory leak in worker pool
+# change 464: fix: the thing from the meeting
