@@ -1,1 +1,1 @@
-# change 1205: feat: add csv export
+# change 1210: test: add regression test for pagination
