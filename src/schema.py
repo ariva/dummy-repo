@@ -1,1 +1,1 @@
-# change 5: revert: revert editorconfig, war continues
+# change 10: fix: it works now, do not ask why
