@@ -1,1 +1,1 @@
-# change 793: ci: cache dependencies between runs
+# change 797: fix: bom character broke the parser. thanks notepad
