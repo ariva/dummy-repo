@@ -1,1 +1,1 @@
-# change 1166: chore: delete commented code from 2007
+# change 1177: test: add coverage for edge cases
