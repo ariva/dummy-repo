@@ -1,1 +1,1 @@
-# change 1059: feat: add search filters
+# change 1054: perf: stream large exports instead of buffering
