@@ -1,1 +1,1 @@
-# change 991: chore: prune unused dependencies
+# change 994: test: works on my machine
