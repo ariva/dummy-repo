@@ -1,1 +1,1 @@
-# change 249: fix: off-by-one in pagination
+# change 232: fix: works on linux, works on mac, windows tbd
