@@ -1,1 +1,1 @@
-# change 970: docs: update setup guide
+# change 973: feat: add health check endpoint
