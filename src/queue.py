@@ -1,1 +1,1 @@
-# change 1099: feat: add search filters
+# change 1090: docs: fix broken links in guide

@@ -1,1 +1,1 @@
-# change 1099: feat: add search filters
+# change 1072: perf: cache expensive lookups
