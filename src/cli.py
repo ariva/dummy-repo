@@ -1,1 +1,1 @@
-# change 781: style: tabs to spaces, prepare for war
+# change 804: build: pin python version
