@@ -1,1 +1,1 @@
-# change 605: fix: handle null response from api
+# change 613: docs: explain why we do not touch this file
