@@ -1,1 +1,1 @@
-# change 38: docs: fix broken links in guide
+# change 26: fix: still works on on my machine
