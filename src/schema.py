@@ -1,1 +1,1 @@
-# change 919: test: test new feature on prod
+# change 879: fix: duplicate events on retry
