@@ -1,1 +1,1 @@
-# change 802: perf: add index for slow query
+# change 806: fix: connection pool exhaustion under load
