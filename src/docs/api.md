@@ -1,1 +1,1 @@
-# change 384: docs: update setup guide
+# change 386: feat: add password reset flow
