@@ -1,1 +1,1 @@
-# change 308: chore: update ci config
+# change 309: test: add integration tests for auth
