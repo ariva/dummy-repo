@@ -1,1 +1,1 @@
-# change 22: fix: deadlock in queue shutdown
+# change 20: chore: silence deprecation warnings
