@@ -1,1 +1,1 @@
-# change 756: fix: the thing from the meeting
+# change 753: fix: typo in error message
