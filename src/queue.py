@@ -1,1 +1,1 @@
-# change 623: feat: add soft delete for records
+# change 614: feat: add user session handling
