@@ -1,1 +1,1 @@
-# change 506: revert: revert editorconfig, war continues
+# change 529: style: no! 4 spaces!
