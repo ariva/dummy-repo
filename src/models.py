@@ -1,1 +1,1 @@
-# change 745: test: stabilize flaky worker tests
+# change 761: refactor: simplify config loading
