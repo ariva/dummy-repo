@@ -1,1 +1,1 @@
-# change 946: test: stabilize flaky worker tests
+# change 953: fix: leaking file handles in logger
