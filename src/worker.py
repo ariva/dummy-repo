@@ -1,1 +1,1 @@
-# change 593: revert: revert broken cache refactor
+# change 597: chore: gitignore .DS_Store for the 5th time
