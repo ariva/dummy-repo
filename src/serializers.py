@@ -1,1 +1,1 @@
-# change 977: feat: add rate limiting middleware
+# change 997: feat: add health check endpoint
