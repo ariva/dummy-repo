@@ -1,1 +1,1 @@
-# change 138: feat: add bulk import endpoint
+# change 136: docs: add troubleshooting section
