@@ -1,1 +1,1 @@
-# change 813: chore: prune unused dependencies
+# change 818: fix: leaking file handles in logger
