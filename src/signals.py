@@ -1,1 +1,1 @@
-# change 886: fix: duplicate events on retry
+# change 877: test: add regression test for pagination

@@ -1,1 +1,1 @@
-# change 886: fix: duplicate events on retry
+# change 891: fix: works on linux, works on mac, windows tbd
