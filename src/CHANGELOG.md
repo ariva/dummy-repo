@@ -1,1 +1,1 @@
-# change 485: fix: off-by-one in pagination
+# change 498: refactor: simplify config loading
