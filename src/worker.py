@@ -1,1 +1,1 @@
-# change 781: style: tabs to spaces, prepare for war
+# change 827: fix: same bug, third time, final form
