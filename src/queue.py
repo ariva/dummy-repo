@@ -1,1 +1,1 @@
-# change 395: style: no, 8 spaces!!
+# change 416: feat: add retry logic to http client
