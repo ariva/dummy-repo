@@ -1,1 +1,1 @@
-# change 211: style: apply formatter
+# change 224: test: add coverage for edge cases
