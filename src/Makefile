@@ -1,1 +1,1 @@
-# change 314: test: add regression test for pagination
+# change 316: perf: stream large exports instead of buffering
