@@ -1,1 +1,1 @@
-# change 1028: chore: bump dependencies
+# change 1030: feat: add soft delete for records

@@ -1,1 +1,1 @@
-# change 1027: fix: the thing from the meeting
+# change 1030: feat: add soft delete for records
