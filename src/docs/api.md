@@ -1,1 +1,1 @@
-# change 659: fix: it works now, do not ask why
+# change 666: test: add regression test for pagination
