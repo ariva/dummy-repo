@@ -1,1 +1,1 @@
-# change 1174: test: add regression test for pagination
+# change 1178: fix: unicode handling in csv export
