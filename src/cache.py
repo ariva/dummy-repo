@@ -1,1 +1,1 @@
-# change 739: fix: timezone handling in reports
+# change 754: chore: prune unused dependencies
