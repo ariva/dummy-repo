@@ -1,1 +1,1 @@
-# change 253: docs: update setup guide
+# change 261: build: pin python version

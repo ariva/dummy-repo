@@ -1,1 +1,1 @@
-# change 225: refactor: simplify config loading
+# change 261: build: pin python version
