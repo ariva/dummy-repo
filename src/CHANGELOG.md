@@ -1,1 +1,1 @@
-# change 294: fix: the thing from the meeting
+# change 301: docs: add architecture diagram
