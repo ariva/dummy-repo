@@ -1,1 +1,1 @@
-# change 494: style: sort imports
+# change 503: chore: appease the linter gods
