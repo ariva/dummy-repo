@@ -1,1 +1,1 @@
-# change 966: docs: explain why we do not touch this file
+# change 970: docs: update setup guide

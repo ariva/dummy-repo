@@ -1,1 +1,1 @@
-# change 946: test: stabilize flaky worker tests
+# change 970: docs: update setup guide
