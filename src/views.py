@@ -1,1 +1,1 @@
-# change 494: style: sort imports
+# change 507: docs: add troubleshooting section
