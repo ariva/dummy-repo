@@ -1,1 +1,1 @@
-# change 293: fix: off-by-one in pagination
+# change 296: fix: ups! undo, undo, undo, remove prod api secrets!

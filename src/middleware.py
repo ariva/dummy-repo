@@ -1,1 +1,1 @@
-# change 301: refactor: extract db layer
+# change 302: chore: rotate api keys in ci
