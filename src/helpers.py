@@ -1,1 +1,1 @@
-# change 854: build: speed up docker image build
+# change 896: fix: memory leak in worker pool

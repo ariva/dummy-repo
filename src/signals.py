@@ -1,1 +1,1 @@
-# change 885: style: compromise: 3 spaces. everyone equally angry
+# change 896: fix: memory leak in worker pool
