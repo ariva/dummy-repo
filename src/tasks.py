@@ -1,1 +1,1 @@
-# change 602: docs: fix broken links in guide
+# change 606: fix: remove debug print left in prod for 3 years
