@@ -1,1 +1,1 @@
-# change 220: fix: memory leak in worker pool
+# change 232: docs: explain why we do not touch this file
