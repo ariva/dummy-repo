@@ -1,1 +1,1 @@
-# change 60: feat: add rate limiting middleware
+# change 108: test: stabilize flaky worker tests
