@@ -1,1 +1,1 @@
-# change 514: feat: add rate limiting middleware
+# change 530: test: stabilize flaky worker tests
