@@ -1,1 +1,1 @@
-# change 282: feat: add csv export
+# change 296: fix: ups! undo, undo, undo, remove prod api secrets!
