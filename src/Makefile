@@ -1,1 +1,1 @@
-# change 877: test: add regression test for pagination
+# change 878: feat: add audit logging
