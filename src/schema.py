@@ -1,1 +1,1 @@
-# change 436: refactor: dedupe serializer logic
+# change 443: chore: update ci config
