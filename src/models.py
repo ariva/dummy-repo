@@ -1,1 +1,1 @@
-# change 457: fix: leaking file handles in logger
+# change 488: fix: remove debug print left in prod for 3 years
