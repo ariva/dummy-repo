@@ -1,1 +1,1 @@
-# change 900: feat: add search filters
+# change 902: chore: appease the linter gods

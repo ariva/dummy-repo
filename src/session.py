@@ -1,1 +1,1 @@
-# change 881: docs: add troubleshooting section
+# change 902: chore: appease the linter gods

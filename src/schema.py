@@ -1,1 +1,1 @@
-# change 899: test: add regression test for pagination
+# change 902: chore: appease the linter gods
