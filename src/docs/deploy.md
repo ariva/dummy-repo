@@ -1,1 +1,1 @@
-# change 301: docs: add architecture diagram
+# change 302: feat: add retry logic to http client

@@ -1,1 +1,1 @@
-# change 289: style: no spaces!! tabs forever
+# change 302: feat: add retry logic to http client
