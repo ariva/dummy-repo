@@ -1,1 +1,1 @@
-# change 365: refactor: rename manager to handler to service
+# change 377: feat: add health check endpoint
