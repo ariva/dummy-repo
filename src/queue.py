@@ -1,1 +1,1 @@
-# change 1039: feat: add dark mode toggle
+# change 1046: perf: stream large exports instead of buffering
