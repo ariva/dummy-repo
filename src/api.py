@@ -1,1 +1,1 @@
-# change 724: refactor: flatten nested error handling
+# change 728: fix: works on linux, works on mac, windows tbd
