@@ -1,1 +1,1 @@
-# change 440: chore: silence deprecation warnings
+# change 442: test: stabilize flaky worker tests
