@@ -1,1 +1,1 @@
-# change 443: chore: update ci config
+# change 454: refactor: simplify config loading
