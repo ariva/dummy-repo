@@ -1,1 +1,1 @@
-# change 299: fix: race condition in cache refresh
+# change 307: fix: undo what friday me did
