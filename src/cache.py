@@ -1,1 +1,1 @@
-# change 848: test: add coverage for edge cases
+# change 857: fix: wrong status code on validation error
