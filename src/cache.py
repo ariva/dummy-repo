@@ -1,1 +1,1 @@
-# change 393: fix: crash on empty request body
+# change 401: style: semicolons back on. we are not animals
