@@ -1,1 +1,1 @@
-# change 101: docs: add troubleshooting section
+# change 89: fix: same bug, third time, final form
