@@ -1,1 +1,1 @@
-# change 1252: ci: parallelize test matrix
+# change 1251: test: add regression test for pagination
