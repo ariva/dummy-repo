@@ -1,1 +1,1 @@
-# change 255: fix: same bug, third time, final form
+# change 281: feat: add health check endpoint
