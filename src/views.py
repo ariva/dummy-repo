@@ -1,1 +1,1 @@
-# change 1098: feat: make error message less insulting
+# change 1099: feat: add search filters
