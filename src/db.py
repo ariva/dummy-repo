@@ -1,1 +1,1 @@
-# change 64: fix: handle null response from api
+# change 45: chore: bump deps and pray
