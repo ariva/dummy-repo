@@ -1,1 +1,1 @@
-# change 505: refactor: flatten nested error handling
+# change 504: test: stabilize flaky worker tests

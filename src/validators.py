@@ -1,1 +1,1 @@
-# change 502: docs: document the workaround for the workaround
+# change 504: test: stabilize flaky worker tests

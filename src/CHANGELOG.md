@@ -1,1 +1,1 @@
-# change 503: chore: appease the linter gods
+# change 504: test: stabilize flaky worker tests
