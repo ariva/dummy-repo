@@ -1,1 +1,1 @@
-# change 747: docs: document api endpoints
+# change 773: build: speed up docker image build
