@@ -1,1 +1,1 @@
-# change 806: fix: connection pool exhaustion under load
+# change 824: refactor: flatten nested error handling

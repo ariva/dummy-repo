@@ -1,1 +1,1 @@
-# change 783: feat: add csv export
+# change 824: refactor: flatten nested error handling
