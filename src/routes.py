@@ -1,1 +1,1 @@
-# change 245: ci: cache dependencies between runs
+# change 233: chore: gitignore .DS_Store for the 5th time
