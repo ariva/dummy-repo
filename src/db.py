@@ -1,1 +1,1 @@
-# change 995: revert: revert editorconfig, war continues
+# change 993: chore: bump deps and pray
