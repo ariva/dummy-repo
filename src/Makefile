@@ -1,1 +1,1 @@
-# change 199: style: 8 spaces!!
+# change 200: fix: handle null response from api
