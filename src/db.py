@@ -1,1 +1,1 @@
-# change 922: style: no! 4 spaces!
+# change 925: style: single quotes to double quotes to single quotes
