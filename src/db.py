@@ -1,1 +1,1 @@
-# change 731: docs: fix broken links in guide
+# change 741: docs: document api endpoints

@@ -1,1 +1,1 @@
-# change 730: perf: stream large exports instead of buffering
+# change 741: docs: document api endpoints
