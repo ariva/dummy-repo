@@ -1,1 +1,1 @@
-# change 506: revert: revert editorconfig, war continues
+# change 509: docs: explain why we do not touch this file
