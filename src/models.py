@@ -1,1 +1,1 @@
-# change 900: feat: add search filters
+# change 881: docs: add troubleshooting section

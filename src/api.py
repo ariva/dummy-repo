@@ -1,1 +1,1 @@
-# change 900: feat: add search filters
+# change 903: fix: typo in error message
