@@ -1,1 +1,1 @@
-# change 42: feat: add search filters
+# change 35: chore: bump deps and pray
