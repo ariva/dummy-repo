@@ -1,1 +1,1 @@
-# change 410: fix: works on linux, works on mac, windows tbd
+# change 397: fix: connection pool exhaustion under load

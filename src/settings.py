@@ -1,1 +1,1 @@
-# change 410: fix: works on linux, works on mac, windows tbd
+# change 400: perf: stream large exports instead of buffering
