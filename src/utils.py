@@ -1,1 +1,1 @@
-# change 785: fix: unicode handling in csv export
+# change 792: style: crlf to lf, who is using windows?
