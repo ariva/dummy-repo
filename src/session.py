@@ -1,1 +1,1 @@
-# change 442: test: stabilize flaky worker tests
+# change 457: fix: leaking file handles in logger
