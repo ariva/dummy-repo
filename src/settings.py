@@ -1,1 +1,1 @@
-# change 941: chore: bump dependencies
+# change 944: docs: document the workaround for the workaround

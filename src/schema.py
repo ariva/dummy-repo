@@ -1,1 +1,1 @@
-# change 879: fix: duplicate events on retry
+# change 943: fix: typo in error message
