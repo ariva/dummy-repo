@@ -1,1 +1,1 @@
-# change 532: feat: add audit logging
+# change 530: test: stabilize flaky worker tests
