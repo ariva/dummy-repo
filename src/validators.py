@@ -1,1 +1,1 @@
-# change 1083: style: compromise: 3 spaces. everyone equally angry
+# change 1054: perf: stream large exports instead of buffering
