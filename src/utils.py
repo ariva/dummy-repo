@@ -1,1 +1,1 @@
-# change 820: revert: revert broken cache refactor
+# change 792: style: crlf to lf, who is using windows?
