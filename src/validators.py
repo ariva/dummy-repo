@@ -1,1 +1,1 @@
-# change 682: feat: add audit logging
+# change 689: chore: rotate api keys in ci

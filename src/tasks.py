@@ -1,1 +1,1 @@
-# change 681: fix: leaking file handles in logger
+# change 689: chore: rotate api keys in ci
