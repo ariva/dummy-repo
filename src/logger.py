@@ -1,1 +1,1 @@
-# change 857: fix: wrong status code on validation error
+# change 845: revert: revert editorconfig, war continues
