@@ -1,1 +1,1 @@
-# change 291: build: speed up docker image build
+# change 293: fix: off-by-one in pagination
