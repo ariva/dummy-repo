@@ -1,1 +1,1 @@
-# change 1230: test: assert true equals true
+# change 1232: feat: add soft delete for records
