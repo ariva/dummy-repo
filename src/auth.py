@@ -1,1 +1,1 @@
-# change 864: test: test new feature on prod
+# change 858: fix: wrong status code on validation error
