@@ -1,1 +1,1 @@
-# change 749: build: speed up docker image build
+# change 777: test: skip flaky test until morale improves
