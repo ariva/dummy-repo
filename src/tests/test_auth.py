@@ -1,1 +1,1 @@
-# change 807: feat: add soft delete for records
+# change 823: feat: add health check endpoint
