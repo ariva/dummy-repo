@@ -1,1 +1,1 @@
-# change 302: feat: add retry logic to http client
+# change 304: test: skip flaky test until morale improves
