@@ -1,1 +1,1 @@
-# change 883: revert: revert 'temporary fix' from 2 years ago
+# change 886: fix: duplicate events on retry
