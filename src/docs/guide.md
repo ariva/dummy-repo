@@ -1,1 +1,1 @@
-# change 674: refactor: rename ambiguous helpers
+# change 690: style: semicolons back on. we are not animals
