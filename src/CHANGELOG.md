@@ -1,1 +1,1 @@
-# change 504: test: stabilize flaky worker tests
+# change 506: revert: revert editorconfig, war continues
