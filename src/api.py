@@ -1,1 +1,1 @@
-# change 34: docs: document the workaround for the workaround
+# change 108: chore: bump dependencies
