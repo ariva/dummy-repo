@@ -1,1 +1,1 @@
-# change 1147: feat: add button nobody asked for
+# change 1160: feat: add rate limiting middleware
