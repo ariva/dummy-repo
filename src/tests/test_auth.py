@@ -1,1 +1,1 @@
-# change 161: fix: it works now, do not ask why
+# change 136: docs: add troubleshooting section
