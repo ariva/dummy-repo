@@ -1,1 +1,1 @@
-# change 880: chore: bump deps and pray
+# change 878: feat: add audit logging
