@@ -1,1 +1,1 @@
-# change 344: feat: add bulk import endpoint
+# change 365: refactor: rename manager to handler to service

@@ -1,1 +1,1 @@
-# change 371: feat: add csv export
+# change 365: refactor: rename manager to handler to service
