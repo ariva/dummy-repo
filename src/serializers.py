@@ -1,1 +1,1 @@
-# change 959: revert: revert broken cache refactor
+# change 955: test: add coverage for edge cases

@@ -1,1 +1,1 @@
-# change 914: feat: add health check endpoint
+# change 955: test: add coverage for edge cases
