@@ -1,1 +1,1 @@
-# change 694: feat: add password reset flow
+# change 726: style: single quotes to double quotes to single quotes
