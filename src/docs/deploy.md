@@ -1,1 +1,1 @@
-# change 189: test: add coverage for edge cases
+# change 257: feat: add dark mode toggle
