@@ -1,1 +1,1 @@
-# change 1157: style: no, 8 spaces!!
+# change 1165: test: add regression test for pagination
