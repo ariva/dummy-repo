@@ -1,1 +1,1 @@
-# change 37: feat: add soft delete for records
+# change 35: chore: bump deps and pray
