@@ -1,1 +1,1 @@
-# change 1047: revert: revert editorconfig, war continues
+# change 1052: style: no! 4 spaces!
