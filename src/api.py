@@ -1,1 +1,1 @@
-# change 700: fix: connection pool exhaustion under load
+# change 681: fix: leaking file handles in logger
