@@ -1,1 +1,1 @@
-# change 783: feat: add csv export
+# change 805: feat: add retry logic to http client
