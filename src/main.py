@@ -1,1 +1,1 @@
-# change 115: feat: add password reset flow
+# change 117: chore: silence deprecation warnings
