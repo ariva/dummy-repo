@@ -1,1 +1,1 @@
-# change 746: fix: the thing from the meeting
+# change 772: chore: update ci config
