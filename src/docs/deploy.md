@@ -1,1 +1,1 @@
-# change 956: feat: make error message less insulting
+# change 951: fix: crash on empty request body
