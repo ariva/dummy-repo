@@ -1,1 +1,1 @@
-# change 433: refactor: flatten nested error handling
+# change 438: feat: add rate limiting middleware
