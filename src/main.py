@@ -1,1 +1,1 @@
-# change 347: style: no spaces!! tabs forever
+# change 375: docs: add troubleshooting section
