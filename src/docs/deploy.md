@@ -1,1 +1,1 @@
-# change 860: fix: remove debug print left in prod for 3 years
+# change 883: revert: revert 'temporary fix' from 2 years ago
