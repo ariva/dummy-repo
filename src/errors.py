@@ -1,1 +1,1 @@
-# change 806: fix: connection pool exhaustion under load
+# change 825: chore: prune unused dependencies

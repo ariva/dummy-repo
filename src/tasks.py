@@ -1,1 +1,1 @@
-# change 776: chore: prune unused dependencies
+# change 825: chore: prune unused dependencies
