@@ -1,1 +1,1 @@
-# change 251: refactor: simplify config loading
+# change 267: feat: add pagination to list endpoint
