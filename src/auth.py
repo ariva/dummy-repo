@@ -1,1 +1,1 @@
-# change 673: refactor: split api handlers
+# change 671: fix: the thing from the meeting
