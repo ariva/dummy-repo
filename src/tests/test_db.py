@@ -1,1 +1,1 @@
-# change 123: fix: bom character broke the parser. thanks notepad
+# change 126: feat: add bulk import endpoint
