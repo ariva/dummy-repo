@@ -1,1 +1,1 @@
-# change 1032: chore: bump dependencies
+# change 1077: fix: undo what friday me did
