@@ -1,1 +1,1 @@
-# change 501: ci: parallelize test matrix
+# change 505: refactor: flatten nested error handling
