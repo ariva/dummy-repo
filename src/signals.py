@@ -1,1 +1,1 @@
-# change 66: test: stabilize flaky worker tests
+# change 76: feat: add input validation

@@ -1,1 +1,1 @@
-# change 82: fix: duplicate events on retry
+# change 59: fix: undo what friday me did
