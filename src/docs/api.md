@@ -1,1 +1,1 @@
-# change 1177: test: add coverage for edge cases
+# change 1178: fix: unicode handling in csv export
