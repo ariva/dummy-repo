@@ -1,1 +1,1 @@
-# change 1050: fix: connection pool exhaustion under load
+# change 1060: fix: leaking file handles in logger
