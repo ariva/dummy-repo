@@ -1,1 +1,1 @@
-# change 377: feat: add health check endpoint
+# change 363: test: add coverage for edge cases
