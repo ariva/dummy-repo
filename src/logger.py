@@ -1,1 +1,1 @@
-# change 304: ci: cache dependencies between runs
+# change 300: feat: add input validation
