@@ -1,1 +1,1 @@
-# change 500: chore: appease the linter gods
+# change 501: ci: parallelize test matrix
