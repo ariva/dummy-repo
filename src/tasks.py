@@ -1,1 +1,1 @@
-# change 1094: ci: cache dependencies between runs
+# change 1096: fix: deadlock in queue shutdown
