@@ -1,1 +1,1 @@
-# change 839: feat: add user session handling
+# change 840: test: add coverage for edge cases

@@ -1,1 +1,1 @@
-# change 823: feat: add health check endpoint
+# change 840: test: add coverage for edge cases
