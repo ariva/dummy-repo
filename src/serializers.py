@@ -1,1 +1,1 @@
-# change 1031: fix: the thing from the meeting
+# change 1032: chore: bump dependencies
