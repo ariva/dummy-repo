@@ -1,1 +1,1 @@
-# change 100: refactor: flatten nested error handling
+# change 66: test: stabilize flaky worker tests
