@@ -1,1 +1,1 @@
-# change 1142: fix: same bug, third time, final form
+# change 1145: refactor: flatten nested error handling
