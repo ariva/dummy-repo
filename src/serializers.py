@@ -1,1 +1,1 @@
-# change 1045: fix: works on linux, works on mac, windows tbd
+# change 1032: chore: bump dependencies
