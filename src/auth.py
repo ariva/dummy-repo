@@ -1,1 +1,1 @@
-# change 807: feat: add soft delete for records
+# change 820: revert: revert broken cache refactor
