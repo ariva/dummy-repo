@@ -1,1 +1,1 @@
-# change 236: feat: add pagination to list endpoint
+# change 260: style: sort imports
