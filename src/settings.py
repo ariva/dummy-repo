@@ -1,1 +1,1 @@
-# change 557: test: works on my machine
+# change 545: docs: update setup guide
