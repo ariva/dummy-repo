@@ -1,1 +1,1 @@
-# change 931: feat: add csv export
+# change 879: fix: duplicate events on retry
