@@ -1,1 +1,1 @@
-# change 899: test: add regression test for pagination
+# change 900: feat: add search filters
