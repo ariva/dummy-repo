@@ -1,1 +1,1 @@
-# change 686: chore: appease the linter gods
+# change 692: style: crlf to lf, who is using windows?
