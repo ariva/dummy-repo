@@ -1,1 +1,1 @@
-# change 646: fix: race condition in cache refresh
+# change 670: style: 2 spaces is a standard!
