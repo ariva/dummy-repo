@@ -1,1 +1,1 @@
-# change 399: perf: add index for slow query
+# change 393: fix: crash on empty request body
