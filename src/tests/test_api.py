@@ -1,1 +1,1 @@
-# change 362: perf: cache expensive lookups
+# change 365: refactor: rename manager to handler to service
