@@ -1,1 +1,1 @@
-# change 216: docs: fix broken links in guide
+# change 226: fix: what is happening? why it still works?
