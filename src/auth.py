@@ -1,1 +1,1 @@
-# change 302: feat: add retry logic to http client
+# change 312: feat: add health check endpoint
