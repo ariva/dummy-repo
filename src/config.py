@@ -1,1 +1,1 @@
-# change 1104: feat: add health check endpoint
+# change 1112: fix: works on linux, works on mac, windows tbd
