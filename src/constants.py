@@ -1,1 +1,1 @@
-# change 66: test: works on my machine
+# change 72: test: add integration tests for auth
