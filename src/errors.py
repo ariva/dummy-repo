@@ -1,1 +1,1 @@
-# change 26: fix: still works on on my machine
+# change 25: chore: gitignore .DS_Store for the 5th time
