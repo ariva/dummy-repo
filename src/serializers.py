@@ -1,1 +1,1 @@
-# change 877: test: add regression test for pagination
+# change 880: chore: bump deps and pray
