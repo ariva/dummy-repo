@@ -1,1 +1,1 @@
-# change 945: fix: deadlock in queue shutdown
+# change 933: fix: undo what friday me did
