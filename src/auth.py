@@ -1,1 +1,1 @@
-# change 550: style: no! 4 spaces!
+# change 560: test: add integration tests for auth
