@@ -1,1 +1,1 @@
-# change 384: docs: update setup guide
+# change 387: feat: add rate limiting middleware
