@@ -1,1 +1,1 @@
-# change 837: chore: rotate api keys in ci
+# change 879: fix: duplicate events on retry
