@@ -1,1 +1,1 @@
-# change 994: test: works on my machine
+# change 999: test: stabilize flaky worker tests
