@@ -1,1 +1,1 @@
-# change 25: docs: document api endpoints
+# change 35: chore: bump deps and pray
