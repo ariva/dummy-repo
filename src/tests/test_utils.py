@@ -1,1 +1,1 @@
-# change 283: feat: add rate limiting middleware
+# change 288: revert: revert broken cache refactor

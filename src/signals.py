@@ -1,1 +1,1 @@
-# change 282: feat: add csv export
+# change 288: revert: revert broken cache refactor
