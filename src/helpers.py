@@ -1,1 +1,1 @@
-# change 579: fix: same bug, third time, final form
+# change 568: feat: add health check endpoint

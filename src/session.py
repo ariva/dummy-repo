@@ -1,1 +1,1 @@
-# change 579: fix: same bug, third time, final form
+# change 577: test: add coverage for edge cases

@@ -1,1 +1,1 @@
-# change 582: ci: cache dependencies between runs
+# change 578: perf: stream large exports instead of buffering
