@@ -1,1 +1,1 @@
-# change 802: perf: add index for slow query
+# change 838: revert: revert 'temporary fix' from 2 years ago
