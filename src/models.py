@@ -1,1 +1,1 @@
-# change 933: fix: undo what friday me did
+# change 940: feat: add soft delete for records
