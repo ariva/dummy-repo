@@ -1,1 +1,1 @@
-# change 905: fix: crash on empty request body
+# change 923: docs: document the workaround for the workaround
