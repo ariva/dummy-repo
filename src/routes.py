@@ -1,1 +1,1 @@
-# change 19: style: sort imports
+# change 22: test: add coverage for edge cases
