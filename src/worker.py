@@ -1,1 +1,1 @@
-# change 981: docs: add architecture diagram
+# change 970: docs: update setup guide
