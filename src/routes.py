@@ -1,1 +1,1 @@
-# change 1241: style: tabs to spaces, prepare for war
+# change 1252: ci: parallelize test matrix
