@@ -1,1 +1,1 @@
-# change 262: fix: what is happening? why it still works?
+# change 300: feat: add input validation
