@@ -1,1 +1,1 @@
-# change 349: style: no! 4 spaces!
+# change 350: docs: add architecture diagram
