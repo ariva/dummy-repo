@@ -1,1 +1,1 @@
-# change 805: feat: add retry logic to http client
+# change 807: feat: add soft delete for records
