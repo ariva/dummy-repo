@@ -1,1 +1,1 @@
-# change 809: ci: parallelize test matrix
+# change 820: revert: revert broken cache refactor
