@@ -1,1 +1,1 @@
-# change 169: fix: stale cache after config reload
+# change 192: fix: what is happening? why it still works?
