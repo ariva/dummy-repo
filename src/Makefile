@@ -1,1 +1,1 @@
-# change 1032: chore: bump dependencies
+# change 1053: chore: appease the linter gods
