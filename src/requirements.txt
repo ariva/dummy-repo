@@ -1,1 +1,1 @@
-# change 681: fix: leaking file handles in logger
+# change 704: fix: deadlock in queue shutdown
