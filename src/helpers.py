@@ -1,1 +1,1 @@
-# change 393: fix: crash on empty request body
+# change 402: revert: revert 'temporary fix' from 2 years ago
