@@ -1,1 +1,1 @@
-# change 877: test: add regression test for pagination
+# change 891: fix: works on linux, works on mac, windows tbd
