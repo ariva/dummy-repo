@@ -1,1 +1,1 @@
-# change 296: feat: add rate limiting middleware
+# change 311: refactor: split api handlers
