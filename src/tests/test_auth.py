@@ -1,1 +1,1 @@
-# change 614: feat: add user session handling
+# change 624: feat: add webhook support
