@@ -1,1 +1,1 @@
-# change 700: fix: connection pool exhaustion under load
+# change 702: fix: works on linux, works on mac, windows tbd
