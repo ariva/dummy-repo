@@ -1,1 +1,1 @@
-# change 269: ci: cache dependencies between runs
+# change 283: chore: bump dependencies
