@@ -1,1 +1,1 @@
-# change 115: style: 8 spaces!!
+# change 146: perf: optimize query batching
