@@ -1,1 +1,1 @@
-# change 880: chore: bump deps and pray
+# change 882: chore: update ci config
