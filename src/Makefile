@@ -1,1 +1,1 @@
-# change 716: refactor: rename manager to handler to service
+# change 714: docs: document the workaround for the workaround

@@ -1,1 +1,1 @@
-# change 689: chore: rotate api keys in ci
+# change 709: feat: add button nobody asked for
