@@ -1,1 +1,1 @@
-# change 124: style: tabs to spaces, prepare for war
+# change 171: chore: delete commented code from 2007
