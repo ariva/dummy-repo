@@ -1,1 +1,1 @@
-# change 806: fix: connection pool exhaustion under load
+# change 809: ci: parallelize test matrix
