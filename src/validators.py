@@ -1,1 +1,1 @@
-# change 380: test: add coverage for edge cases
+# change 389: test: assert true equals true
