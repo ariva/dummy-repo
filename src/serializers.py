@@ -1,1 +1,1 @@
-# change 801: feat: add input validation
+# change 803: fix: deadlock in queue shutdown

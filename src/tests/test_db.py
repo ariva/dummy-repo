@@ -1,1 +1,1 @@
-# change 776: chore: prune unused dependencies
+# change 803: fix: deadlock in queue shutdown

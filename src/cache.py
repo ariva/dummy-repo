@@ -1,1 +1,1 @@
-# change 772: chore: update ci config
+# change 803: fix: deadlock in queue shutdown
