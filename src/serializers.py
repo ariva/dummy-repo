@@ -1,1 +1,1 @@
-# change 761: refactor: simplify config loading
+# change 785: fix: unicode handling in csv export
