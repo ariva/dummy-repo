@@ -1,1 +1,1 @@
-# change 1220: feat: add dark mode toggle
+# change 1225: fix: works on linux, works on mac, windows tbd
