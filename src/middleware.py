@@ -1,1 +1,1 @@
-# change 282: style: tabs to spaces, prepare for war
+# change 287: fix: works on linux, works on mac, windows tbd
