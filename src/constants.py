@@ -1,1 +1,1 @@
-# change 802: perf: add index for slow query
+# change 831: feat: make error message less insulting
