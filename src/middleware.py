@@ -1,1 +1,1 @@
-# change 246: feat: add password reset flow
+# change 244: chore: rotate api keys in ci
