@@ -1,1 +1,1 @@
-# change 301: docs: add architecture diagram
+# change 308: chore: update ci config
