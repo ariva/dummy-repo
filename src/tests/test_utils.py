@@ -1,1 +1,1 @@
-# change 960: chore: appease the linter gods
+# change 966: docs: explain why we do not touch this file

@@ -1,1 +1,1 @@
-# change 958: feat: add search filters
+# change 946: test: stabilize flaky worker tests

@@ -1,1 +1,1 @@
-# change 958: feat: add search filters
+# change 942: feat: add input validation

@@ -1,1 +1,1 @@
-# change 941: chore: bump dependencies
+# change 951: fix: crash on empty request body
