@@ -1,1 +1,1 @@
-# change 438: feat: add rate limiting middleware
+# change 459: test: stabilize flaky worker tests
