@@ -1,1 +1,1 @@
-# change 808: fix: typo in error message
+# change 811: perf: add index for slow query
