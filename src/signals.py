@@ -1,1 +1,1 @@
-# change 707: feat: add audit logging
+# change 694: feat: add password reset flow
