@@ -1,1 +1,1 @@
-# change 1073: fix: connection pool exhaustion under load
+# change 1070: fix: typo in error message
