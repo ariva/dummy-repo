@@ -1,1 +1,1 @@
-# change 608: fix: wrong status code on validation error
+# change 578: perf: stream large exports instead of buffering
