@@ -1,1 +1,1 @@
-# change 187: fix: commit all!!!
+# change 204: perf: optimize query batching
