@@ -1,1 +1,1 @@
-# change 723: fix: deadlock in queue shutdown
+# change 731: docs: fix broken links in guide
