@@ -1,1 +1,1 @@
-# change 574: feat: add input validation
+# change 579: fix: same bug, third time, final form
