@@ -1,1 +1,1 @@
-# change 20: chore: silence deprecation warnings
+# change 21: style: semicolons back on. we are not animals
