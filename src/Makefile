@@ -1,1 +1,1 @@
-# change 642: ci: parallelize test matrix
+# change 637: docs: add troubleshooting section
