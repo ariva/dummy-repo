@@ -1,1 +1,1 @@
-# change 92: feat: add dark mode toggle
+# change 93: chore: bump deps and pray
