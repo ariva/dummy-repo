@@ -1,1 +1,1 @@
-# change 485: fix: off-by-one in pagination
+# change 486: fix: memory leak in worker pool
