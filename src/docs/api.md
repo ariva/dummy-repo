@@ -1,1 +1,1 @@
-# change 508: ci: parallelize test matrix
+# change 509: docs: explain why we do not touch this file
