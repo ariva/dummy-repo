@@ -1,1 +1,1 @@
-# change 1249: chore: bump dependencies
+# change 1245: chore: delete commented code from 2007
