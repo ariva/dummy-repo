@@ -1,1 +1,1 @@
-# change 221: fix: race condition in cache refresh
+# change 222: docs: update setup guide
