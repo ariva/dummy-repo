@@ -1,1 +1,1 @@
-# change 951: fix: crash on empty request body
+# change 971: test: add integration tests for auth
