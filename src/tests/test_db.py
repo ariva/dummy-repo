@@ -1,1 +1,1 @@
-# change 678: fix: deadlock in queue shutdown
+# change 700: fix: connection pool exhaustion under load
