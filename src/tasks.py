@@ -1,1 +1,1 @@
-# change 749: build: speed up docker image build
+# change 763: docs: add troubleshooting section
