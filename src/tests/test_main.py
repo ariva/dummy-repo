@@ -1,1 +1,1 @@
-# change 473: style: sort imports
+# change 486: fix: memory leak in worker pool
