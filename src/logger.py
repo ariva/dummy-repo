@@ -1,1 +1,1 @@
-# change 451: test: works on my machine
+# change 469: refactor: extract db layer
