@@ -1,1 +1,1 @@
-# change 400: perf: stream large exports instead of buffering
+# change 411: chore: bump dependencies
