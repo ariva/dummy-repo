@@ -1,1 +1,1 @@
-# change 15: style: no! 4 spaces!
+# change 22: fix: deadlock in queue shutdown
