@@ -1,1 +1,1 @@
-# change 1: fix: race condition in cache refresh
+# change 25: chore: gitignore .DS_Store for the 5th time

@@ -1,1 +1,1 @@
-# change 6: test: test new feature on prod
+# change 25: chore: gitignore .DS_Store for the 5th time
