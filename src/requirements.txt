@@ -1,1 +1,1 @@
-# change 519: test: works on my machine
+# change 524: fix: memory leak in worker pool
