@@ -1,1 +1,1 @@
-# change 572: chore: rotate api keys in ci
+# change 578: perf: stream large exports instead of buffering
