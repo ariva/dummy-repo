@@ -1,1 +1,1 @@
-# change 946: test: stabilize flaky worker tests
+# change 977: feat: add rate limiting middleware
