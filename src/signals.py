@@ -1,1 +1,1 @@
-# change 316: perf: stream large exports instead of buffering
+# change 324: feat: add audit logging
