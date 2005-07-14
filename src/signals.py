@@ -1,1 +1,1 @@
-# change 324: feat: add audit logging
+# change 334: feat: add pagination to list endpoint
