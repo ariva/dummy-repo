@@ -1,1 +1,1 @@
-# change 340: feat: add audit logging
+# change 288: revert: revert broken cache refactor
