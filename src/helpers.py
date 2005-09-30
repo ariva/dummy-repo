@@ -1,1 +1,1 @@
-# change 336: style: 8 spaces!!
+# change 303: fix: deadlock in queue shutdown
