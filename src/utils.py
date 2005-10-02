@@ -1,1 +1,1 @@
-# change 335: fix: wrong status code on validation error
+# change 342: fix: memory leak in worker pool
