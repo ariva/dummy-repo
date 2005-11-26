@@ -1,1 +1,1 @@
-# change 345: feat: add csv export
+# change 342: fix: memory leak in worker pool
