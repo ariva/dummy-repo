@@ -1,1 +1,1 @@
-# change 351: feat: make error message less insulting
+# change 354: feat: add search filters
