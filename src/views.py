@@ -1,1 +1,1 @@
-# change 305: style: no spaces!! tabs forever
+# change 355: fix: handle null response from api
