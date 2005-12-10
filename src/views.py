@@ -1,1 +1,1 @@
-# change 305: style: no spaces!! tabs forever
+# change 357: perf: add index for slow query
