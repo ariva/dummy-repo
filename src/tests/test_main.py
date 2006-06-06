@@ -1,1 +1,1 @@
-# change 342: fix: memory leak in worker pool
+# change 385: fix: works on linux, works on mac, it's enough

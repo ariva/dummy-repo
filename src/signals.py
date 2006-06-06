@@ -1,1 +1,1 @@
-# change 378: feat: make error message less insulting
+# change 385: fix: works on linux, works on mac, it's enough

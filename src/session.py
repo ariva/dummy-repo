@@ -1,1 +1,1 @@
-# change 353: feat: add search filters
+# change 385: fix: works on linux, works on mac, it's enough
