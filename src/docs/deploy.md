@@ -1,1 +1,1 @@
-# change 371: refactor: split api handlers
+# change 391: ci: parallelize test matrix
