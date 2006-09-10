@@ -1,1 +1,1 @@
-# change 386: chore: bump deps and pray
+# change 401: docs: add troubleshooting section

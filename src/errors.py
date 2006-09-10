@@ -1,1 +1,1 @@
-# change 374: fix: stale cache after config reload
+# change 401: docs: add troubleshooting section
