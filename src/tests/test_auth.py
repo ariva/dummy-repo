@@ -1,1 +1,1 @@
-# change 386: chore: bump deps and pray
+# change 402: test: works on my machine
