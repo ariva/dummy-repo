@@ -1,1 +1,1 @@
-# change 386: chore: bump deps and pray
+# change 403: chore: appease the linter gods
