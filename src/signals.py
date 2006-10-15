@@ -1,1 +1,1 @@
-# change 400: fix: crash on empty request body
+# change 405: refactor: replace globals with dependency injection
