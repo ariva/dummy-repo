@@ -1,1 +1,1 @@
-# change 402: test: works on my machine
+# change 398: test: add integration tests for auth

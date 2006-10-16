@@ -1,1 +1,1 @@
-# change 394: feat: add rate limiting middleware
+# change 389: test: add integration tests for auth
