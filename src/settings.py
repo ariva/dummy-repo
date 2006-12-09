@@ -1,1 +1,1 @@
-# change 403: chore: appease the linter gods
+# change 409: perf: add index for slow query
