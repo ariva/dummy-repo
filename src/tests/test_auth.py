@@ -1,1 +1,1 @@
-# change 386: chore: bump deps and pray
+# change 410: fix: typo in error message
