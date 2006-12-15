@@ -1,1 +1,1 @@
-# change 403: chore: appease the linter gods
+# change 413: feat: add retry logic to http client
