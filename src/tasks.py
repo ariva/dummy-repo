@@ -1,1 +1,1 @@
-# change 387: test: skip flaky test until morale improves
+# change 409: perf: add index for slow query

@@ -1,1 +1,1 @@
-# change 370: style: 2 spaces is a standard!
+# change 413: feat: add retry logic to http client

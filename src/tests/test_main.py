@@ -1,1 +1,1 @@
-# change 405: refactor: replace globals with dependency injection
+# change 403: chore: appease the linter gods
