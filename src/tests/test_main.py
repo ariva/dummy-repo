@@ -1,1 +1,1 @@
-# change 403: chore: appease the linter gods
+# change 418: fix: bom character broke the parser. thanks notepad
