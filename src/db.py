@@ -1,1 +1,1 @@
-# change 417: test: stabilize flaky worker tests
+# change 421: fix: stale cache after config reload
