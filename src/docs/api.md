@@ -1,1 +1,1 @@
-# change 423: fix: works on linux, works on mac, it's enough
+# change 421: fix: stale cache after config reload

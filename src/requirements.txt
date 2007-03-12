@@ -1,1 +1,1 @@
-# change 425: style: 8 spaces!!
+# change 421: fix: stale cache after config reload

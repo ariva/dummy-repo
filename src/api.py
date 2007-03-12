@@ -1,1 +1,1 @@
-# change 425: style: 8 spaces!!
+# change 389: test: add integration tests for auth
