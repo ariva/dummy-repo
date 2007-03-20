@@ -1,1 +1,1 @@
-# change 427: build: speed up docker image build
+# change 429: feat: add password reset flow
