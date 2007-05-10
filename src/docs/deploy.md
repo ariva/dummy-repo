@@ -1,1 +1,1 @@
-# change 429: feat: add password reset flow
+# change 434: refactor: extract db layer
