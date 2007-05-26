@@ -1,1 +1,1 @@
-# change 428: chore: Study hard, work hard, when to live? Die hard?
+# change 438: fix: works on linux, works on mac, it's enough
