@@ -1,1 +1,1 @@
-# change 438: fix: works on linux, works on mac, it's enough
+# change 440: chore: delete commented code from 2007
