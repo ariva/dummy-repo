@@ -1,1 +1,1 @@
-# change 443: refactor: replace globals with dependency injection
+# change 429: feat: add password reset flow
