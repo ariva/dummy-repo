@@ -1,1 +1,1 @@
-# change 442: feat: add health check endpoint
+# change 450: perf: cache expensive lookups
