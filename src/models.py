@@ -1,1 +1,1 @@
-# change 456: refactor: simplify config loading
+# change 457: style: 8 spaces!!
