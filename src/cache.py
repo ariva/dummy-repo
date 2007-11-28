@@ -1,1 +1,1 @@
-# change 464: fix: off-by-one in pagination
+# change 466: fix: works on linux, works on mac, it's enough
