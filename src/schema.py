@@ -1,1 +1,1 @@
-# change 471: refactor: flatten nested error handling
+# change 480: feat: make error message less insulting
