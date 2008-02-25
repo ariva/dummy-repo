@@ -1,1 +1,1 @@
-# change 466: fix: works on linux, works on mac, it's enough
+# change 483: style: single quotes to double quotes to single quotes
