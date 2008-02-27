@@ -1,1 +1,1 @@
-# change 473: fix: commit all!!!
+# change 485: chore: add editorconfig to end the indentation war
