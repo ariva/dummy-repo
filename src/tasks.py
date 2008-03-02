@@ -1,1 +1,1 @@
-# change 474: style: tabs to spaces, prepare for war
+# change 488: style: lf to crlf, me. i am using windows
