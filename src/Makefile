@@ -1,1 +1,1 @@
-# change 480: feat: make error message less insulting
+# change 482: feat: add search filters
