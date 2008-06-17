@@ -1,1 +1,1 @@
-# change 478: revert: revert editorconfig, war continues
+# change 502: feat: add rate limiting middleware

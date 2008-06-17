@@ -1,1 +1,1 @@
-# change 495: style: 8 spaces!!
+# change 493: chore: prune unused dependencies

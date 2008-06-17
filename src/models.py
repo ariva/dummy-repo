@@ -1,1 +1,1 @@
-# change 482: feat: add search filters
+# change 502: feat: add rate limiting middleware

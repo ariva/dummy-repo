@@ -1,1 +1,1 @@
-# change 479: feat: add user session handling
+# change 502: feat: add rate limiting middleware
