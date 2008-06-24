@@ -1,1 +1,1 @@
-# change 503: feat: add input validation
+# change 500: fix: undo what friday me did
