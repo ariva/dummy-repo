@@ -1,1 +1,1 @@
-# change 484: fix: connection pool exhaustion under load
+# change 505: ci: cache dependencies between runs
