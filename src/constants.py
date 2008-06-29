@@ -1,1 +1,1 @@
-# change 471: refactor: flatten nested error handling
+# change 506: fix: works on linux, works on mac, it's enough

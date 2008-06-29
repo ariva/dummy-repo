@@ -1,1 +1,1 @@
-# change 498: ci: cache dependencies between runs
+# change 506: fix: works on linux, works on mac, it's enough
