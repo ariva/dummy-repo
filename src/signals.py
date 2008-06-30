@@ -1,1 +1,1 @@
-# change 505: ci: cache dependencies between runs
+# change 507: test: add regression test for pagination
