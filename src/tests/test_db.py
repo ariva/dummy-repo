@@ -1,1 +1,1 @@
-# change 505: ci: cache dependencies between runs
+# change 467: ci: parallelize test matrix
