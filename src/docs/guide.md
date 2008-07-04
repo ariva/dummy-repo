@@ -1,1 +1,1 @@
-# change 505: ci: cache dependencies between runs
+# change 508: fix: unicode handling in csv export
