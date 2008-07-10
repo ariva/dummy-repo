@@ -1,1 +1,1 @@
-# change 506: fix: works on linux, works on mac, it's enough
+# change 510: revert: revert 'temporary fix' from 2 years ago
