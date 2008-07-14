@@ -1,1 +1,1 @@
-# change 486: chore: rotate api keys in ci
+# change 510: revert: revert 'temporary fix' from 2 years ago

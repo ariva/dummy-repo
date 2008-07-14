@@ -1,1 +1,1 @@
-# change 508: fix: unicode handling in csv export
+# change 502: feat: add rate limiting middleware
