@@ -1,1 +1,1 @@
-# change 520: chore: silence deprecation warnings
+# change 528: test: test new feature on prod
