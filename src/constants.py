@@ -1,1 +1,1 @@
-# change 531: feat: add dark mode toggle
+# change 532: style: apply formatter
