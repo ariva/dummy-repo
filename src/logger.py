@@ -1,1 +1,1 @@
-# change 542: perf: stream large exports instead of buffering
+# change 535: refactor: simplify config loading
