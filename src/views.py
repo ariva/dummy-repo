@@ -1,1 +1,1 @@
-# change 529: perf: remove sleep(5) someone added to debug
+# change 513: chore: bump deps and pray
