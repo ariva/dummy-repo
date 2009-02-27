@@ -1,1 +1,1 @@
-# change 538: test: assert true equals true
+# change 547: fix: race condition in cache refresh
