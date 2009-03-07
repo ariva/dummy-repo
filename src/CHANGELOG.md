@@ -1,1 +1,1 @@
-# change 537: style: 8 spaces!!
+# change 551: style: semicolons back on. we are not animals
