@@ -1,1 +1,1 @@
-# change 543: chore: Study hard, work hard, when to live? Die hard?
+# change 546: fix: duplicate events on retry
