@@ -1,1 +1,1 @@
-# change 528: test: test new feature on prod
+# change 552: chore: appease the linter gods
