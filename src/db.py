@@ -1,1 +1,1 @@
-# change 546: fix: duplicate events on retry
+# change 537: style: 8 spaces!!
