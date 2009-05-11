@@ -1,1 +1,1 @@
-# change 559: style: sort imports
+# change 561: chore: prune unused dependencies
