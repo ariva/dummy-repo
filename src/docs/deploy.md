@@ -1,1 +1,1 @@
-# change 578: style: 8 spaces!!
+# change 580: ci: parallelize test matrix
