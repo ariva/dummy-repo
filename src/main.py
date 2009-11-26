@@ -1,1 +1,1 @@
-# change 589: fix: it works now, do not ask why
+# change 590: feat: add search filters
