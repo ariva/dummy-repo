@@ -1,1 +1,1 @@
-# change 596: refactor: extract db layer
+# change 577: feat: add webhook support
