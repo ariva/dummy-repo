@@ -1,1 +1,1 @@
-# change 593: ci: cache dependencies between runs
+# change 600: feat: add audit logging
