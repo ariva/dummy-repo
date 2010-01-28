@@ -1,1 +1,1 @@
-# change 590: feat: add search filters
+# change 602: build: pin python version
