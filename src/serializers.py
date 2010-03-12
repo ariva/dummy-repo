@@ -1,1 +1,1 @@
-# change 600: feat: add audit logging
+# change 606: fix: still works on on my machine

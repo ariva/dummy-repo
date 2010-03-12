@@ -1,1 +1,1 @@
-# change 593: ci: cache dependencies between runs
+# change 606: fix: still works on on my machine
