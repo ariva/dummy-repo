@@ -1,1 +1,1 @@
-# change 611: style: 8 spaces!!
+# change 616: docs: update setup guide
