@@ -1,1 +1,1 @@
-# change 609: test: skip flaky test until morale improves
+# change 624: fix: the thing from the meeting
