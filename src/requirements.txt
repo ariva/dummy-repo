@@ -1,1 +1,1 @@
-# change 615: fix: commit all!!!
+# change 622: feat: add retry logic to http client
