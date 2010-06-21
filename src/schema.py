@@ -1,1 +1,1 @@
-# change 611: style: 8 spaces!!
+# change 625: test: stabilize flaky worker tests
