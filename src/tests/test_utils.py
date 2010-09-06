@@ -1,1 +1,1 @@
-# change 639: refactor: flatten nested error handling
+# change 640: feat: add input validation
