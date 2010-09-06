@@ -1,1 +1,1 @@
-# change 611: style: 8 spaces!!
+# change 639: refactor: flatten nested error handling
