@@ -1,1 +1,1 @@
-# change 611: style: 8 spaces!!
+# change 642: revert: revert editorconfig, war continues
