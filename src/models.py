@@ -1,1 +1,1 @@
-# change 639: refactor: flatten nested error handling
+# change 644: perf: add index for slow query
