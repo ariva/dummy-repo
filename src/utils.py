@@ -1,1 +1,1 @@
-# change 622: feat: add retry logic to http client
+# change 654: fix: what is happening? why it still works?
