@@ -1,1 +1,1 @@
-# change 648: fix: race condition in cache refresh
+# change 654: fix: what is happening? why it still works?
