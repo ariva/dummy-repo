@@ -1,1 +1,1 @@
-# change 650: perf: add index for slow query
+# change 655: style: tabs to spaces, prepare for war
