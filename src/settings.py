@@ -1,1 +1,1 @@
-# change 666: feat: add webhook support
+# change 669: build: speed up docker image build
