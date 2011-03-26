@@ -1,1 +1,1 @@
-# change 666: feat: add webhook support
+# change 667: fix: it works now, do not ask why
