@@ -1,1 +1,1 @@
-# change 671: style: sort imports
+# change 673: build: pin python version
