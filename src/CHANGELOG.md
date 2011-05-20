@@ -1,1 +1,1 @@
-# change 671: style: sort imports
+# change 675: test: add regression test for pagination

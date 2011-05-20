@@ -1,1 +1,1 @@
-# change 670: refactor: simplify config loading
+# change 675: test: add regression test for pagination
