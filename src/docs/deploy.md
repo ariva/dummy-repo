@@ -1,1 +1,1 @@
-# change 672: refactor: simplify config loading
+# change 676: style: apply formatter
