@@ -1,1 +1,1 @@
-# change 650: perf: add index for slow query
+# change 681: fix: commit all!!!
