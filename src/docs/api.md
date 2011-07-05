@@ -1,1 +1,1 @@
-# change 686: fix: duplicate events on retry
+# change 680: refactor: simplify config loading
