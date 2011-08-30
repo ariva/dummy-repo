@@ -1,1 +1,1 @@
-# change 682: fix: wrong status code on validation error
+# change 672: refactor: simplify config loading
