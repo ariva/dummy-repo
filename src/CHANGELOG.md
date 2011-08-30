@@ -1,1 +1,1 @@
-# change 681: fix: commit all!!!
+# change 690: docs: document api endpoints
