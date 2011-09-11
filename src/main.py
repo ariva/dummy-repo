@@ -1,1 +1,1 @@
-# change 677: feat: add csv export
+# change 695: test: add coverage for edge cases
