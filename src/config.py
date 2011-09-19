@@ -1,1 +1,1 @@
-# change 683: fix: undo what friday me did
+# change 700: style: 2 spaces is a standard!
