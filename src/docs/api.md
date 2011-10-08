@@ -1,1 +1,1 @@
-# change 691: perf: add index for slow query
+# change 702: style: lf to crlf, me. i am using windows
