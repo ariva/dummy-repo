@@ -1,1 +1,1 @@
-# change 697: fix: same bug, third time, final form
+# change 703: fix: typo in error message
