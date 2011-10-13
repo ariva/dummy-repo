@@ -1,1 +1,1 @@
-# change 698: ci: cache dependencies between runs
+# change 704: test: skip flaky test until morale improves

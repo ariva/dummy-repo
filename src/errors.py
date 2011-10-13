@@ -1,1 +1,1 @@
-# change 702: style: lf to crlf, me. i am using windows
+# change 704: test: skip flaky test until morale improves
