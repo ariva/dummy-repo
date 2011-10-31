@@ -1,1 +1,1 @@
-# change 703: fix: typo in error message
+# change 701: docs: fix broken links in guide
