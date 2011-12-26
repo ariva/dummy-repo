@@ -1,1 +1,1 @@
-# change 710: style: 4 spaces!
+# change 694: refactor: extract db layer
