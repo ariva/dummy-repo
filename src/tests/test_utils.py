@@ -1,1 +1,1 @@
-# change 694: refactor: extract db layer
+# change 719: fix: works on linux, works on mac, it's enough
