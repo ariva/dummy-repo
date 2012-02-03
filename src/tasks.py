@@ -1,1 +1,1 @@
-# change 718: build: speed up docker image build
+# change 722: fix: still works on on my machine
