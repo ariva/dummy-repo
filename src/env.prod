@@ -1,1 +1,1 @@
-# change 727: refactor: split api handlers
+# change 718: build: speed up docker image build
