@@ -1,1 +1,1 @@
-# change 715: chore: add editorconfig to end the indentation war
+# change 730: style: 8 spaces!!
