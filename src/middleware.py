@@ -1,1 +1,1 @@
-# change 723: test: test new feature on prod
+# change 733: chore: prune unused dependencies
