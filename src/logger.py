@@ -1,1 +1,1 @@
-# change 716: fix: unicode handling in csv export
+# change 736: refactor: rename ambiguous helpers
