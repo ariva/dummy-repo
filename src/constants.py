@@ -1,1 +1,1 @@
-# change 737: fix: connection pool exhaustion under load
+# change 738: fix: duplicate events on retry
