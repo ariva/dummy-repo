@@ -1,1 +1,1 @@
-# change 740: ci: parallelize test matrix
+# change 741: fix: handle null response from api
