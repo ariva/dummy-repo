@@ -1,1 +1,1 @@
-# change 741: fix: handle null response from api
+# change 734: chore: update ci config
