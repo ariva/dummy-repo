@@ -1,1 +1,1 @@
-# change 721: style: apply formatter
+# change 742: feat: add user session handling
