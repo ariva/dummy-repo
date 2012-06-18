@@ -1,1 +1,1 @@
-# change 730: style: 8 spaces!!
+# change 743: refactor: flatten nested error handling
