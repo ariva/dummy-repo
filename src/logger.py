@@ -1,1 +1,1 @@
-# change 711: test: add coverage for edge cases
+# change 745: feat: add button nobody asked for
