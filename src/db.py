@@ -1,1 +1,1 @@
-# change 740: ci: parallelize test matrix
+# change 747: test: test new feature on prod
