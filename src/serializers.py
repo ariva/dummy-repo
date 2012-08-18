@@ -1,1 +1,1 @@
-# change 748: perf: cache expensive lookups
+# change 749: revert: revert editorconfig, war continues
