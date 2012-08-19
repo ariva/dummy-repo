@@ -1,1 +1,1 @@
-# change 726: feat: add input validation
+# change 742: feat: add user session handling
