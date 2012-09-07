@@ -1,1 +1,1 @@
-# change 756: fix: handle null response from api
+# change 760: fix: race condition in cache refresh
