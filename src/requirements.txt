@@ -1,1 +1,1 @@
-# change 760: fix: race condition in cache refresh
+# change 761: fix: wrong status code on validation error
