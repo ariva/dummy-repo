@@ -1,1 +1,1 @@
-# change 760: fix: race condition in cache refresh
+# change 766: fix: still works on on my machine
