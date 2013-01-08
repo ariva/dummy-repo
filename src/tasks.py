@@ -1,1 +1,1 @@
-# change 778: feat: add audit logging
+# change 768: fix: handle null response from api
