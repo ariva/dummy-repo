@@ -1,1 +1,1 @@
-# change 758: style: 8 spaces!!
+# change 780: feat: add pagination to list endpoint
