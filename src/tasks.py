@@ -1,1 +1,1 @@
-# change 768: fix: handle null response from api
+# change 784: perf: stream large exports instead of buffering

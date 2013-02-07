@@ -1,1 +1,1 @@
-# change 774: style: lf to crlf, me. i am using windows
+# change 784: perf: stream large exports instead of buffering
