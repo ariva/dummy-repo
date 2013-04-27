@@ -1,1 +1,1 @@
-# change 794: fix: memory leak in worker pool
+# change 786: fix: timezone handling in reports
