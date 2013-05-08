@@ -1,1 +1,1 @@
-# change 766: fix: still works on on my machine
+# change 801: feat: add user session handling
