@@ -1,1 +1,1 @@
-# change 760: fix: race condition in cache refresh
+# change 802: style: tabs to spaces, prepare for war

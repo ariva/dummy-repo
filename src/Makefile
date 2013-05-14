@@ -1,1 +1,1 @@
-# change 768: fix: handle null response from api
+# change 802: style: tabs to spaces, prepare for war

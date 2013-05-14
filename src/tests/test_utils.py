@@ -1,1 +1,1 @@
-# change 801: feat: add user session handling
+# change 802: style: tabs to spaces, prepare for war
