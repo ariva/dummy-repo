@@ -1,1 +1,1 @@
-# change 792: refactor: dedupe serializer logic
+# change 804: fix: undo what friday me did
