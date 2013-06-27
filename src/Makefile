@@ -1,1 +1,1 @@
-# change 802: style: tabs to spaces, prepare for war
+# change 805: style: crlf to lf, who is using windows?

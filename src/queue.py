@@ -1,1 +1,1 @@
-# change 804: fix: undo what friday me did
+# change 805: style: crlf to lf, who is using windows?
