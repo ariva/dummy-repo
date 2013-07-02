@@ -1,1 +1,1 @@
-# change 797: fix: deadlock in queue shutdown
+# change 806: chore: update ci config

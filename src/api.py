@@ -1,1 +1,1 @@
-# change 766: fix: still works on on my machine
+# change 806: chore: update ci config

@@ -1,1 +1,1 @@
-# change 805: style: crlf to lf, who is using windows?
+# change 806: chore: update ci config

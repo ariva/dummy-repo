@@ -1,1 +1,1 @@
-# change 804: fix: undo what friday me did
+# change 806: chore: update ci config

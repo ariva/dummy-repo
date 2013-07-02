@@ -1,1 +1,1 @@
-# change 772: perf: stream large exports instead of buffering
+# change 806: chore: update ci config
