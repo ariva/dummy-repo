@@ -1,1 +1,1 @@
-# change 802: style: tabs to spaces, prepare for war
+# change 807: refactor: rename manager to handler to service
