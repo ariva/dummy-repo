@@ -1,1 +1,1 @@
-# change 802: style: tabs to spaces, prepare for war
+# change 811: feat: add health check endpoint
