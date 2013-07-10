@@ -1,1 +1,1 @@
-# change 804: fix: undo what friday me did
+# change 812: fix: wrong status code on validation error
