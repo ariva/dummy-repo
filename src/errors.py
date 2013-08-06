@@ -1,1 +1,1 @@
-# change 807: refactor: rename manager to handler to service
+# change 815: fix: deadlock in queue shutdown
