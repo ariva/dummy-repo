@@ -1,1 +1,1 @@
-# change 815: fix: deadlock in queue shutdown
+# change 816: perf: cache expensive lookups
