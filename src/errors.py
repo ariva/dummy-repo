@@ -1,1 +1,1 @@
-# change 807: refactor: rename manager to handler to service
+# change 821: docs: fix broken links in guide
