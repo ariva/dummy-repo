@@ -1,1 +1,1 @@
-# change 819: style: no spaces!! tabs forever
+# change 822: ci: parallelize test matrix
