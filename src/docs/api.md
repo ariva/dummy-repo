@@ -1,1 +1,1 @@
-# change 791: feat: add csv export
+# change 827: feat: add search filters
