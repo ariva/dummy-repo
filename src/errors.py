@@ -1,1 +1,1 @@
-# change 825: fix: unicode handling in csv export
+# change 828: chore: rotate api keys in ci
