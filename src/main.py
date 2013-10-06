@@ -1,1 +1,1 @@
-# change 828: chore: rotate api keys in ci
+# change 829: feat: add dark mode toggle
