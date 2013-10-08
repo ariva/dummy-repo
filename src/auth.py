@@ -1,1 +1,1 @@
-# change 760: fix: race condition in cache refresh
+# change 822: ci: parallelize test matrix

@@ -1,1 +1,1 @@
-# change 827: feat: add search filters
+# change 802: style: tabs to spaces, prepare for war
