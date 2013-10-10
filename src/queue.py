@@ -1,1 +1,1 @@
-# change 818: chore: appease the linter gods
+# change 828: chore: rotate api keys in ci
