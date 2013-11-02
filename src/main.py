@@ -1,1 +1,1 @@
-# change 807: refactor: rename manager to handler to service
+# change 832: fix: the thing from the meeting

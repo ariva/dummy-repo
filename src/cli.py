@@ -1,1 +1,1 @@
-# change 822: ci: parallelize test matrix
+# change 832: fix: the thing from the meeting

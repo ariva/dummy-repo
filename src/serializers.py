@@ -1,1 +1,1 @@
-# change 818: chore: appease the linter gods
+# change 832: fix: the thing from the meeting
