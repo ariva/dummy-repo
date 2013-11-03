@@ -1,1 +1,1 @@
-# change 828: chore: rotate api keys in ci
+# change 832: fix: the thing from the meeting
