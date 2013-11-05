@@ -1,1 +1,1 @@
-# change 832: fix: the thing from the meeting
+# change 834: fix: leaking file handles in logger
