@@ -1,1 +1,1 @@
-# change 807: refactor: rename manager to handler to service
+# change 833: revert: revert 'temporary fix' from 2 years ago
