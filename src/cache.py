@@ -1,1 +1,1 @@
-# change 786: fix: timezone handling in reports
+# change 832: fix: the thing from the meeting

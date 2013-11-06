@@ -1,1 +1,1 @@
-# change 824: fix: what is happening? why it still works?
+# change 832: fix: the thing from the meeting
