@@ -1,1 +1,1 @@
-# change 832: fix: the thing from the meeting
+# change 838: fix: works on linux, works on mac, it's enough

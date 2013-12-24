@@ -1,1 +1,1 @@
-# change 834: fix: leaking file handles in logger
+# change 838: fix: works on linux, works on mac, it's enough

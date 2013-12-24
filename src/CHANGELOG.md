@@ -1,1 +1,1 @@
-# change 802: style: tabs to spaces, prepare for war
+# change 838: fix: works on linux, works on mac, it's enough
