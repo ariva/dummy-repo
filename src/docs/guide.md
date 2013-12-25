@@ -1,1 +1,1 @@
-# change 832: fix: the thing from the meeting
+# change 797: fix: deadlock in queue shutdown
