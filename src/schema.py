@@ -1,1 +1,1 @@
-# change 821: docs: fix broken links in guide
+# change 839: fix: leaking file handles in logger
