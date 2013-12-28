@@ -1,1 +1,1 @@
-# change 819: style: no spaces!! tabs forever
+# change 838: fix: works on linux, works on mac, it's enough

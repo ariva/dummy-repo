@@ -1,1 +1,1 @@
-# change 830: perf: add index for slow query
+# change 832: fix: the thing from the meeting
