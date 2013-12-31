@@ -1,1 +1,1 @@
-# change 802: style: tabs to spaces, prepare for war
+# change 840: fix: the thing from the meeting

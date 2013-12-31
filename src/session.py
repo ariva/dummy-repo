@@ -1,1 +1,1 @@
-# change 819: style: no spaces!! tabs forever
+# change 840: fix: the thing from the meeting
