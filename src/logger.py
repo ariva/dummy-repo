@@ -1,1 +1,1 @@
-# change 830: perf: add index for slow query
+# change 838: fix: works on linux, works on mac, it's enough

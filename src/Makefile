@@ -1,1 +1,1 @@
-# change 837: docs: explain why we do not touch this file
+# change 838: fix: works on linux, works on mac, it's enough
