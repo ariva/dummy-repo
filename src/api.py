@@ -1,1 +1,1 @@
-# change 841: feat: add audit logging
+# change 840: fix: the thing from the meeting
