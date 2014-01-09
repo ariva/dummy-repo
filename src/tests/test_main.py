@@ -1,1 +1,1 @@
-# change 819: style: no spaces!! tabs forever
+# change 844: feat: add user session handling
