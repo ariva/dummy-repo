@@ -1,1 +1,1 @@
-# change 845: chore: rotate api keys in ci
+# change 846: test: add regression test for pagination
