@@ -1,1 +1,1 @@
-# change 843: fix: off-by-one in pagination
+# change 848: style: tabs to spaces, prepare for war
