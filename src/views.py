@@ -1,1 +1,1 @@
-# change 857: style: 2 spaces is a standard!
+# change 864: refactor: rename ambiguous helpers
