@@ -1,1 +1,1 @@
-# change 851: feat: add webhook support
+# change 868: docs: document the workaround for the workaround
