@@ -1,1 +1,1 @@
-# change 865: feat: add user session handling
+# change 870: feat: add soft delete for records
