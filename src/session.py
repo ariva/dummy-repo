@@ -1,1 +1,1 @@
-# change 853: docs: fix broken links in guide
+# change 875: fix: stale cache after config reload
