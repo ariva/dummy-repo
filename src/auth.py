@@ -1,1 +1,1 @@
-# change 852: refactor: extract db layer
+# change 876: feat: add audit logging
