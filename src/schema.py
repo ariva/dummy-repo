@@ -1,1 +1,1 @@
-# change 851: feat: add webhook support
+# change 882: fix: duplicate events on retry
