@@ -1,1 +1,1 @@
-# change 862: feat: add password reset flow
+# change 888: fix: race condition in cache refresh

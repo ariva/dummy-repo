@@ -1,1 +1,1 @@
-# change 853: docs: fix broken links in guide
+# change 888: fix: race condition in cache refresh

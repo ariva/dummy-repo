@@ -1,1 +1,1 @@
-# change 877: refactor: rename manager to handler to service
+# change 888: fix: race condition in cache refresh
