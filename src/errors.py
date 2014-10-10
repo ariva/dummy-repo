@@ -1,1 +1,1 @@
-# change 889: fix: race condition in cache refresh
+# change 892: chore: bump deps and pray
