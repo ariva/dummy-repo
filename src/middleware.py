@@ -1,1 +1,1 @@
-# change 886: test: test new feature on prod
+# change 895: feat: add bulk import endpoint
