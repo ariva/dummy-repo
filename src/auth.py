@@ -1,1 +1,1 @@
-# change 892: chore: bump deps and pray
+# change 900: perf: stream large exports instead of buffering

@@ -1,1 +1,1 @@
-# change 889: fix: race condition in cache refresh
+# change 900: perf: stream large exports instead of buffering
