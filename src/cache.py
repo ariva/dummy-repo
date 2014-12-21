@@ -1,1 +1,1 @@
-# change 886: test: test new feature on prod
+# change 903: chore: bump dependencies
