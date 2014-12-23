@@ -1,1 +1,1 @@
-# change 879: feat: add soft delete for records
+# change 901: fix: works on linux, works on mac, it's enough

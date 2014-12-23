@@ -1,1 +1,1 @@
-# change 882: fix: duplicate events on retry
+# change 889: fix: race condition in cache refresh
