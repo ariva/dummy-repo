@@ -1,1 +1,1 @@
-# change 902: feat: add search filters
+# change 904: perf: stream large exports instead of buffering
