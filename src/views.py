@@ -1,1 +1,1 @@
-# change 903: chore: bump dependencies
+# change 907: test: stabilize flaky worker tests
