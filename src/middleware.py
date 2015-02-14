@@ -1,1 +1,1 @@
-# change 905: chore: delete commented code from 2007
+# change 910: fix: duplicate events on retry

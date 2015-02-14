@@ -1,1 +1,1 @@
-# change 904: perf: stream large exports instead of buffering
+# change 910: fix: duplicate events on retry
