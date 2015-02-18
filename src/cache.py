@@ -1,1 +1,1 @@
-# change 907: test: stabilize flaky worker tests
+# change 892: chore: bump deps and pray
