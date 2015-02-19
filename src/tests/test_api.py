@@ -1,1 +1,1 @@
-# change 900: perf: stream large exports instead of buffering
+# change 911: test: add regression test for pagination
