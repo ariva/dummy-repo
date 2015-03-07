@@ -1,1 +1,1 @@
-# change 891: revert: revert editorconfig, war continues
+# change 901: fix: works on linux, works on mac, it's enough

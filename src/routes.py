@@ -1,1 +1,1 @@
-# change 881: style: no spaces!! tabs forever
+# change 901: fix: works on linux, works on mac, it's enough
