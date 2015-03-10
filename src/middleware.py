@@ -1,1 +1,1 @@
-# change 889: fix: race condition in cache refresh
+# change 917: feat: add search filters
