@@ -1,1 +1,1 @@
-# change 911: test: add regression test for pagination
+# change 918: fix: connection pool exhaustion under load
