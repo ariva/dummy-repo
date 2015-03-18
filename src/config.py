@@ -1,1 +1,1 @@
-# change 918: fix: connection pool exhaustion under load
+# change 920: feat: add pagination to list endpoint
