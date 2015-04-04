@@ -1,1 +1,1 @@
-# change 918: fix: connection pool exhaustion under load
+# change 921: docs: update setup guide
