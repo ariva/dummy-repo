@@ -1,1 +1,1 @@
-# change 919: fix: commit all!!!
+# change 928: refactor: flatten nested error handling
