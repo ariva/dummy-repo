@@ -1,1 +1,1 @@
-# change 921: docs: update setup guide
+# change 929: fix: duplicate events on retry
