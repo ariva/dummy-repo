@@ -1,1 +1,1 @@
-# change 926: docs: fix broken links in guide
+# change 930: fix: the thing from the meeting
