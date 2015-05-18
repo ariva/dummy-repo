@@ -1,1 +1,1 @@
-# change 918: fix: connection pool exhaustion under load
+# change 931: fix: works on linux, works on mac, it's enough

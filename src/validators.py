@@ -1,1 +1,1 @@
-# change 920: feat: add pagination to list endpoint
+# change 931: fix: works on linux, works on mac, it's enough
