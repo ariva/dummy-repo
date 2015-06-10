@@ -1,1 +1,1 @@
-# change 921: docs: update setup guide
+# change 935: ci: parallelize test matrix
