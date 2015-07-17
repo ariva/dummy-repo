@@ -1,1 +1,1 @@
-# change 921: docs: update setup guide
+# change 939: docs: explain why we do not touch this file
