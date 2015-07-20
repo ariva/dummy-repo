@@ -1,1 +1,1 @@
-# change 918: fix: connection pool exhaustion under load
+# change 930: fix: the thing from the meeting

@@ -1,1 +1,1 @@
-# change 919: fix: commit all!!!
+# change 926: docs: fix broken links in guide

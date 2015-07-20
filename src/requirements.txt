@@ -1,1 +1,1 @@
-# change 918: fix: connection pool exhaustion under load
+# change 926: docs: fix broken links in guide
