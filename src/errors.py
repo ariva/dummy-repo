@@ -1,1 +1,1 @@
-# change 930: fix: the thing from the meeting
+# change 892: chore: bump deps and pray

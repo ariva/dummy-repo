@@ -1,1 +1,1 @@
-# change 930: fix: the thing from the meeting
+# change 920: feat: add pagination to list endpoint
