@@ -1,1 +1,1 @@
-# change 933: test: add coverage for edge cases
+# change 943: chore: bump deps and pray
