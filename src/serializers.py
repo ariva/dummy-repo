@@ -1,1 +1,1 @@
-# change 939: docs: explain why we do not touch this file
+# change 922: chore: Study hard, work hard, when to live? Die hard?

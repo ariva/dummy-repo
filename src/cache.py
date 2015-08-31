@@ -1,1 +1,1 @@
-# change 921: docs: update setup guide
+# change 931: fix: works on linux, works on mac, it's enough
