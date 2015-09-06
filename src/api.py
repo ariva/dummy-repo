@@ -1,1 +1,1 @@
-# change 943: chore: bump deps and pray
+# change 931: fix: works on linux, works on mac, it's enough
