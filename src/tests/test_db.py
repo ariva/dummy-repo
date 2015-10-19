@@ -1,1 +1,1 @@
-# change 931: fix: works on linux, works on mac, it's enough
+# change 949: docs: explain why we do not touch this file
