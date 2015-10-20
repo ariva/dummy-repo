@@ -1,1 +1,1 @@
-# change 948: chore: prune unused dependencies
+# change 950: fix: leaking file handles in logger
