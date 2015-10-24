@@ -1,1 +1,1 @@
-# change 892: chore: bump deps and pray
+# change 952: build: speed up docker image build
