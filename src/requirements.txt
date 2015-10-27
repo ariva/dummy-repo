@@ -1,1 +1,1 @@
-# change 931: fix: works on linux, works on mac, it's enough
+# change 954: style: lf to crlf, me. i am using windows
