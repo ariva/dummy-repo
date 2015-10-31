@@ -1,1 +1,1 @@
-# change 955: feat: add webhook support
+# change 931: fix: works on linux, works on mac, it's enough
