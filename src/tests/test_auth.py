@@ -1,1 +1,1 @@
-# change 957: feat: add health check endpoint
+# change 960: fix: same bug, third time, final form
