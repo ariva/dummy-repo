@@ -1,1 +1,1 @@
-# change 931: fix: works on linux, works on mac, it's enough
+# change 961: fix: crash on empty request body
