@@ -1,1 +1,1 @@
-# change 961: fix: crash on empty request body
+# change 959: docs: fix broken links in guide
