@@ -1,1 +1,1 @@
-# change 955: feat: add webhook support
+# change 959: docs: fix broken links in guide
