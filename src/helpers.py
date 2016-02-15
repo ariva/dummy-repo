@@ -1,1 +1,1 @@
-# change 968: fix: unicode handling in csv export
+# change 962: fix: stale cache after config reload
