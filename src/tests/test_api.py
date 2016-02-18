@@ -1,1 +1,1 @@
-# change 965: chore: Study hard, work hard, when to live? Die hard?
+# change 969: test: stabilize flaky worker tests

@@ -1,1 +1,1 @@
-# change 911: test: add regression test for pagination
+# change 969: test: stabilize flaky worker tests
