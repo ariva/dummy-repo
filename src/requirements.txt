@@ -1,1 +1,1 @@
-# change 969: test: stabilize flaky worker tests
+# change 954: style: lf to crlf, me. i am using windows

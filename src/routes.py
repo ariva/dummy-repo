@@ -1,1 +1,1 @@
-# change 969: test: stabilize flaky worker tests
+# change 931: fix: works on linux, works on mac, it's enough
