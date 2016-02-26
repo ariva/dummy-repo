@@ -1,1 +1,1 @@
-# change 963: perf: cache expensive lookups
+# change 972: chore: Study hard, work hard, when to live? Die hard?
