@@ -1,1 +1,1 @@
-# change 931: fix: works on linux, works on mac, it's enough
+# change 974: refactor: replace globals with dependency injection
