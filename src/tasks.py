@@ -1,1 +1,1 @@
-# change 962: fix: stale cache after config reload
+# change 984: ci: parallelize test matrix
