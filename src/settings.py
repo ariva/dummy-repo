@@ -1,1 +1,1 @@
-# change 986: fix: duplicate events on retry
+# change 996: ci: cache dependencies between runs

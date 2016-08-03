@@ -1,1 +1,1 @@
-# change 986: fix: duplicate events on retry
+# change 991: feat: add soft delete for records
