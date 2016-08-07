@@ -1,1 +1,1 @@
-# change 981: perf: stream large exports instead of buffering
+# change 998: fix: handle null response from api

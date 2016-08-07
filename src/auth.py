@@ -1,1 +1,1 @@
-# change 996: ci: cache dependencies between runs
+# change 998: fix: handle null response from api
