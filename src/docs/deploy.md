@@ -1,1 +1,1 @@
-# change 1007: chore: gitignore .DS_Store for the 5th time
+# change 994: chore: appease the linter gods
