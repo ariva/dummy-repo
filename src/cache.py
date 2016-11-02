@@ -1,1 +1,1 @@
-# change 1010: revert: revert broken cache refactor
+# change 1012: style: apply formatter
