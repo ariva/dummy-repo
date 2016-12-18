@@ -1,1 +1,1 @@
-# change 1012: style: apply formatter
+# change 1022: docs: add architecture diagram
