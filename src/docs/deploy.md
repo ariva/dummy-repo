@@ -1,1 +1,1 @@
-# change 1018: style: 8 spaces!!
+# change 1026: docs: document the workaround for the workaround
