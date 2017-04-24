@@ -1,1 +1,1 @@
-# change 1035: chore: update ci config
+# change 1040: docs: fix broken links in guide

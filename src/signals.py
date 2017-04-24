@@ -1,1 +1,1 @@
-# change 1012: style: apply formatter
+# change 1040: docs: fix broken links in guide
