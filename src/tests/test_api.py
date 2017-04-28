@@ -1,1 +1,1 @@
-# change 1035: chore: update ci config
+# change 1034: test: add coverage for edge cases
