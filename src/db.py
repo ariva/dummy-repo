@@ -1,1 +1,1 @@
-# change 1049: test: stabilize flaky worker tests
+# change 1051: fix: the thing from the meeting

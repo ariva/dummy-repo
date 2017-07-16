@@ -1,1 +1,1 @@
-# change 1050: build: speed up docker image build
+# change 1051: fix: the thing from the meeting
