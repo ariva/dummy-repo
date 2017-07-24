@@ -1,1 +1,1 @@
-# change 1047: feat: add dark mode toggle
+# change 1055: fix: connection pool exhaustion under load
