@@ -1,1 +1,1 @@
-# change 1050: build: speed up docker image build
+# change 1020: test: add regression test for pagination
