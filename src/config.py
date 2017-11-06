@@ -1,1 +1,1 @@
-# change 1040: docs: fix broken links in guide
+# change 1054: fix: race condition in cache refresh

@@ -1,1 +1,1 @@
-# change 1040: docs: fix broken links in guide
+# change 1055: fix: connection pool exhaustion under load
