@@ -1,1 +1,1 @@
-# change 1061: revert: revert broken cache refactor
+# change 1077: fix: connection pool exhaustion under load
