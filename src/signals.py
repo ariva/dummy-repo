@@ -1,1 +1,1 @@
-# change 1077: fix: connection pool exhaustion under load
+# change 1055: fix: connection pool exhaustion under load
