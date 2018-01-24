@@ -1,1 +1,1 @@
-# change 1072: fix: what is happening? why it still works?
+# change 1083: perf: cache expensive lookups
