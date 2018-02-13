@@ -1,1 +1,1 @@
-# change 1087: ci: parallelize test matrix
+# change 1054: fix: race condition in cache refresh
