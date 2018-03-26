@@ -1,1 +1,1 @@
-# change 1089: docs: document the workaround for the workaround
+# change 1090: perf: cache expensive lookups
