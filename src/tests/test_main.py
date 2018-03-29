@@ -1,1 +1,1 @@
-# change 1083: perf: cache expensive lookups
+# change 1094: test: add coverage for edge cases
