@@ -1,1 +1,1 @@
-# change 1093: feat: add password reset flow
+# change 1096: feat: add rate limiting middleware
