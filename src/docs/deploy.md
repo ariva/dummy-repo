@@ -1,1 +1,1 @@
-# change 1090: perf: cache expensive lookups
+# change 1097: docs: explain why we do not touch this file
