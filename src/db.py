@@ -1,1 +1,1 @@
-# change 1099: style: no spaces!! tabs forever
+# change 1083: perf: cache expensive lookups

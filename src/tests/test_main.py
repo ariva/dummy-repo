@@ -1,1 +1,1 @@
-# change 1096: feat: add rate limiting middleware
+# change 1094: test: add coverage for edge cases

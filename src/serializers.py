@@ -1,1 +1,1 @@
-# change 1092: fix: undo what friday me did
+# change 1094: test: add coverage for edge cases
