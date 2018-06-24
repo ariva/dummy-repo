@@ -1,1 +1,1 @@
-# change 1083: perf: cache expensive lookups
+# change 1107: feat: add soft delete for records
