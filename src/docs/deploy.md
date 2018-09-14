@@ -1,1 +1,1 @@
-# change 1110: chore: Study hard, work hard, when to live? Die hard?
+# change 1119: fix: works on linux, works on mac, it's enough
