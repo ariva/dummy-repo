@@ -1,1 +1,1 @@
-# change 1120: fix: memory leak in worker pool
+# change 1115: fix: works on linux, works on mac, it's enough
