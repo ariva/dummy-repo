@@ -1,1 +1,1 @@
-# change 1125: feat: add pagination to list endpoint
+# change 1130: fix: typo in error message
