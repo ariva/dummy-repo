@@ -1,1 +1,1 @@
-# change 1158: fix: commit all!!!
+# change 1166: docs: document api endpoints
