@@ -1,1 +1,1 @@
-# change 1158: fix: commit all!!!
+# change 1170: refactor: simplify config loading
