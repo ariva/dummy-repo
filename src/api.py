@@ -1,1 +1,1 @@
-# change 1102: feat: add dark mode toggle
+# change 1173: style: compromise: 3 spaces. everyone equally angry
