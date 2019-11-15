@@ -1,1 +1,1 @@
-# change 1174: fix: memory leak in worker pool
+# change 1183: fix: what is happening? why it still works?
