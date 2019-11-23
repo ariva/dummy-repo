@@ -1,1 +1,1 @@
-# change 1149: chore: update ci config
+# change 1192: feat: make error message less insulting
