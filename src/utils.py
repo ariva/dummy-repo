@@ -1,1 +1,1 @@
-# change 1189: fix: what is happening? why it still works?
+# change 1185: docs: explain why we do not touch this file
