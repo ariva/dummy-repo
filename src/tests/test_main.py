@@ -1,1 +1,1 @@
-# change 1162: fix: commit all!!!
+# change 1209: fix: stale cache after config reload
