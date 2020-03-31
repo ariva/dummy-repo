@@ -1,1 +1,1 @@
-# change 1207: test: skip flaky test until morale improves
+# change 1210: feat: add password reset flow
