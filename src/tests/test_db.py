@@ -1,1 +1,1 @@
-# change 1203: feat: add input validation
+# change 1212: docs: document the workaround for the workaround
