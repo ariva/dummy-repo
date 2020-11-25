@@ -1,1 +1,1 @@
-# change 1241: feat: add rate limiting middleware
+# change 1250: feat: add user session handling
