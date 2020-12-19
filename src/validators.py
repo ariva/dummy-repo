@@ -1,1 +1,1 @@
-# change 1253: fix: works on linux, works on mac, windows tbd
+# change 1246: feat: add input validation
